@@ -1,7 +1,7 @@
 ---
 name: ordenamiento-territorial
-description: "Guía integral de ordenamiento territorial basada en Gómez Orea y Gómez Villarino (2013), ampliada con República Dominicana (Ley 368-22, PNOT 2024-2054 y guía PMOT): diagnóstico, unidades de integración, capacidad de acogida, conflictos, escenarios, modelo territorial, zonificación, normativa, EAE y gestión. Con énfasis en cartografía especializada: catálogo de mapas, escalas, CRS, simbología, matrices, layout, QA y trazabilidad. Incluye fuentes de datos públicos de RD y del mundo."
-keywords: ordenamiento territorial, planificación territorial, POT, PDOT, POU, ordenación del territorio, cartografía temática, SIG, capacidad de acogida, unidades de integración, zonificación, uso del suelo, conflictos territoriales, escenarios, EAE, normativa, atlas de mapas, República Dominicana, Ley 368-22, PNOT, PMOT, IDSU, PMOT General, PMOT Básico, PMOT Mínimo, códigos AMB SE ESP, uso agropecuario, fuentes de datos, datos abiertos, IDERD, ONE, SIGEO RD, DATAGUA, OpenStreetMap, geoBoundaries, Copernicus
+description: "Guía integral de ordenamiento territorial basada en Gómez Orea y Gómez Villarino (2013), ampliada con República Dominicana (Ley 368-22, PNOT 2024-2054 y guía PMOT): diagnóstico, unidades de integración, capacidad de acogida, conflictos, escenarios, modelo territorial, zonificación, normativa, EAE y gestión. Con énfasis en cartografía especializada: catálogo de mapas, escalas, CRS, simbología, matrices, layout, QA y trazabilidad. Incluye fuentes de datos públicos y arbolado urbano."
+keywords: ordenamiento territorial, planificación territorial, POT, PDOT, POU, ordenación del territorio, cartografía temática, SIG, capacidad de acogida, unidades de integración, zonificación, uso del suelo, conflictos territoriales, escenarios, EAE, normativa, atlas de mapas, República Dominicana, Ley 368-22, PNOT, PMOT, IDSU, PMOT General, PMOT Básico, PMOT Mínimo, códigos AMB SE ESP, uso agropecuario, fuentes de datos, datos abiertos, IDERD, ONE, SIGEO RD, DATAGUA, OpenStreetMap, geoBoundaries, Copernicus, arbolado urbano, arboricultura urbana, infraestructura verde, sombra urbana, priorización multicriterio, LAM OS, VISAR
 license: MIT
 ---
 
@@ -17,6 +17,7 @@ Esta skill operacionaliza el método de **Domingo Gómez Orea y Alejandro Gómez
 - Diagnóstico territorial, modelo territorial actual, sistema de asentamientos, canales de relación, conflictos, riesgos, paisaje o diagnóstico integrado.
 - **Cartografía especializada**: catálogo y serie de mapas, mapa de unidades de integración, capacidad de acogida, conflictos, escenarios, modelo objetivo, categorías de ordenación, mapas normativos, atlas, mapas para EAE o para participación.
 - **Búsqueda de datos**: localizar límites, censo, suelos, agua, riesgo, imágenes, infraestructura y estadísticas para un diagnóstico o un mapa; ver `references/15-fuentes-datos-publicos.md`.
+- **Zonas urbanas y arbolado**: sombra, infraestructura verde, priorización de plantaciones y evaluación multicriterio de emplazamientos; ver `references/16-arbolado-urbano-y-zonas-urbanas.md`.
 - Evaluación de alternativas, escenarios, indicadores, DAFO, AHP/ELECTRE, programa de intervención, seguimiento.
 - Revisión, auditoría o corrección de un plan o de una serie cartográfica existente.
 - **República Dominicana**: Ley 368-22, PNOT/PRODT/PMOT, IDSU, planes especiales, zonificación de usos preferentes, códigos AMB/SE/ESP, mapas base, uso agropecuario; ver la sección siguiente.
@@ -46,6 +47,22 @@ servicio que responde no equivale a un dato descargado y validado. El estado de 
 direcciones se comprobó el 1/1/2027 y puede cambiar; si una falla, usa la alternativa
 documentada. Para datos oficiales de República Dominicana, IDERD u ONE tienen prioridad
 sobre los límites globales.
+
+## Zonas urbanas y arbolado urbano
+
+Para decisiones de arbolado urbano —dónde plantar, cómo priorizar sombra y cómo evaluar
+emplazamientos— usa `references/16-arbolado-urbano-y-zonas-urbanas.md`. La regla es
+distinguir **necesidad** (dónde hacen falta beneficios), **factibilidad** (dónde puede
+vivir un árbol) y **presupuesto** (qué cartera ejecutar). El mapa de necesidad no concede
+permiso de plantación: primero se aplican restricciones no compensables y solo después se
+calcula un índice multicriterio (D/E/V/F) con pesos explícitos y sensibilidad.
+
+El documento base es una **propuesta metodológica** de Martínez Gaitán (2027): sus
+pesos, umbrales y costes son ilustrativos, no una calibración universal, y la conexión con
+VISAR®/LAM OS® no está presentada como resultados empíricos. La Orden TMA/851/2021 y el
+Reglamento (UE) 2024/1991 art. 8 son normativa española/europea; en República Dominicana u
+otro país se adaptan a la normativa local. La sombra se mide sobre el uso real, no por
+número de árboles plantados.
 
 ## La distinción que gobierna todo
 
@@ -94,6 +111,7 @@ sobre los límites globales.
 | **RD: buscar detalle en las fuentes** | `references/fuentes-rd/INDICE-FUENTES.md` | `scripts/buscar_rd.py` |
 | **Datos: ¿dónde consigo una capa, cifra o servicio?** | `references/15-fuentes-datos-publicos.md` | `references/fuentes-datos-publicos/SKILL.md` |
 | **RD: límites, censo, SIGEO RD, minería, parcelas** | `references/fuentes-datos-publicos/references/rd.md` | `references/15-fuentes-datos-publicos.md` |
+| **Zonas urbanas: arbolado, sombra o plantación** | `references/16-arbolado-urbano-y-zonas-urbanas.md` | `references/08-playbooks.md` (Playbook 13), `templates/arbolado-urbano-*` |
 
 ## Ejemplo trabajado
 

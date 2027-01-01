@@ -2,6 +2,31 @@
 
 Todos los cambios relevantes de la skill se registran en este archivo.
 
+## [1.2.0] - 2027-01-01
+
+### Añadido
+
+- Referencia `16-arbolado-urbano-y-zonas-urbanas.md`: marco técnico de Martínez Gaitán
+  (2027) para arbolado, sombra y priorización multicriterio de plantaciones urbanas.
+- Papel LAM OS Technical Paper 005 (PDF y texto extraído) y su nota de origen y derechos
+  en `references/fuentes-urbanas/`.
+- Playbook 13 de arbolado urbano y plantillas `arbolado-urbano-candidatos.csv`,
+  `arbolado-urbano-escenarios.csv` y su LEEME.
+- Sección y ruta rápida de zonas urbanas en `SKILL.md`; ejemplos y alcance en el README.
+
+### Cambios
+
+- La descripción de la skill incorpora el arbolado urbano.
+- El README pasa a v1.2.0 y enumera 17 referencias de trabajo.
+
+### Notas
+
+- El documento base es una propuesta metodológica de un tercero: pesos, umbrales y costes
+  son ilustrativos; no sustituye proyecto técnico, autorización ni inspección. La
+  normativa citada (Orden TMA/851/2021 y Reglamento (UE) 2024/1991) es española/europea.
+- Los derechos del paper pertenecen a su autor; no se aplica la licencia MIT a ese
+  documento. Ver `references/fuentes-urbanas/ORIGEN.md`.
+
 ## [1.1.0] - 2027-01-01
 
 ### Añadido

@@ -11,6 +11,7 @@ La skill cita y resume fuentes que **no son propiedad del mantenedor** del repos
 - **Gómez Orea, Domingo; Gómez Villarino, Alejandro (2013).** *Ordenación Territorial*. 3.ª ed. Madrid: Ediciones Mundi-Prensa. El libro no se distribuye en este repositorio; solo se citan conceptos, figuras, capítulos y páginas con fines de estudio y referencia.
 - **Documentos oficiales de la República Dominicana**: Ley núm. 368-22 de Ordenamiento Territorial, Uso de Suelo y Asentamientos Humanos; Guía metodológica para el PMOT (PNUD/DGODT, 2016); Guía didáctica para la formulación de instrumentos de ordenamiento territorial municipal (MEPyD/VIOTDR, tercera versión); PNOT 2024-2054 (propuesta inicial para consulta); nota conceptual e índice comentado del PNOT; listado de códigos de mapas; y clasificación de usos agropecuarios.
 - **Imágenes** en `references/assets/`: mapas 1-3 del PNOT y tablas de niveles del PMOT, tomadas de los documentos oficiales indicados.
+- **LAM OS® Technical Paper 005**: Martínez Gaitán, Óscar (2027). *¿Dónde plantar el próximo árbol? Modelos multicriterio de decisión urbana*. LAM OS® Technical Papers 005, v1.0, LAMOSTP-005-2027, LOS ÁRBOLES MÁGICOS®. El PDF y su texto extraído se incluyen en `references/fuentes-urbanas/` como material de consulta; los derechos son de su autor y marcas. La metodología se resume en `references/16-arbolado-urbano-y-zonas-urbanas.md`; sus pesos y cifras son ilustrativos. Detalle en [`references/fuentes-urbanas/ORIGEN.md`](references/fuentes-urbanas/ORIGEN.md).
 - **Subskill `fuentes-datos-publicos`**: índice, referencias y paquete incorporados desde
   <https://github.com/Eliu0731/Skill_datosgeo_rd>, autoría de Eliu0731, consulta del
   1/1/2027. El repositorio de origen no declara una licencia; se conserva la atribución y
@@ -33,7 +34,7 @@ Esta skill es una guía metodológica y técnica. No sustituye la asesoría lega
 Si utilizas o adaptas la skill, cita el repositorio y, cuando corresponda, las fuentes originales:
 
 ```text
-Eliu0731. (2027). ordenamiento-territorial (v1.1.0) [Skill para DeepSeek Harness].
+Eliu0731. (2027). ordenamiento-territorial (v1.2.0) [Skill para DeepSeek Harness].
 GitHub. https://github.com/Eliu0731/Skill_ordenamientoT
 ```
 

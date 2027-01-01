@@ -56,6 +56,22 @@ textos legales y de planificación) con `references/fuentes-datos-publicos/` (d�
 encontrar capas, cifras y servicios). Para un producto cartográfico, registra siempre
 institución, producto, fecha de consulta, licencia, CRS y escala de la fuente.
 
+## Arbolado urbano y zonas urbanas (2027)
+
+En la versión 1.2.0 se incorporó el papel técnico de Martínez Gaitán, Óscar (2027).
+*¿Dónde plantar el próximo árbol? Modelos multicriterio de decisión urbana*. LAM OS®
+Technical Papers 005, v1.0, enero de 2027, LAMOSTP-005-2027. El PDF y el texto extraído se
+guardan en `references/fuentes-urbanas/`; la síntesis está en
+`references/16-arbolado-urbano-y-zonas-urbanas.md`.
+
+Es una **propuesta metodológica**, no un estándar oficial ni una norma municipal. Separa
+necesidad, factibilidad y presupuesto; usa restricciones no compensables antes del índice
+multicriterio D/E/V/F. Sus pesos, umbrales, costes y puntuaciones son **ilustrativos**; no
+reporta una campaña experimental ni validaciones de VISAR®/LAM OS®. La Orden TMA/851/2021
+y el Reglamento (UE) 2024/1991, art. 8, son normativa española/europea: adáptalos a la
+jurisdicción. Los derechos del documento pertenecen a su autor; ver
+`references/fuentes-urbanas/ORIGEN.md`.
+
 ## Qué aporta el libro (y qué no)
 
 **Sí aporta:**

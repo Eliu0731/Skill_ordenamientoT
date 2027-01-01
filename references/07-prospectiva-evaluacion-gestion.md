@@ -228,6 +228,8 @@ Recomendaciones:
 
 Productos: matriz, ranking, mapa de alternativas (si son territoriales), memoria de evaluación, acta de decisión.
 
+Para un caso urbano de **arbolado y sombra**, el procedimiento concreto —unidad tramo/acera, restricciones no compensables, criterios D/E/V/F, normalización, sensibilidad, cartera y seguimiento— está en `16-arbolado-urbano-y-zonas-urbanas.md`.
+
 ## 6. Evaluación Ambiental Estratégica (EAE) **[ampliación]**
 
 El PDF no contiene el capítulo de EAE; se completa con práctica estándar. Adapta el procedimiento a la normativa nacional y subnacional. Enfoque típico:

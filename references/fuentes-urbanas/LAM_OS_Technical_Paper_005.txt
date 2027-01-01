@@ -1,0 +1,504 @@
+
+===== PAGINA 1 =====
+LAM OS® TECHNICAL PAPERS
+005
+¿Dónde plantar
+el próximo árbol?
+Modelos multicriterio de decisión urbana
+ESQUEMA CONCEPTUAL / NO ES CARTOGRAFÍA REAL
+Óscar Martínez Gaitán
+LOS ÁRBOLES MÁGICOS®
+LAMOSTP-005-2027  •  ENERO 2027  •  v1.0
+
+===== PAGINA 2 =====
+LAM OS® TECHNICAL PAPERS
+005  /  2027
+RESUMEN
+La decisión empieza antes de plantar
+Propuesta metodológica para situar árboles donde puedan aportar valor a largo plazo.
+LOS ÁRBOLES MÁGICOS®  |  LAMOSTP-005-2027
+02 / 11
+Las ciudades disponen de recursos limitados para ampliar y conservar su infraestructura verde.
+Desde la arboricultura y la planificación urbana, conviene identificar dónde la nueva cobertura
+arbórea puede responder mejor a déficits de sombra, exposición térmica y desigualdad territorial,
+sin comprometer el espacio funcional de la calle ni la viabilidad del ejemplar. Un mapa de necesidad
+es una base útil; la elección de una localización requiere incorporar restricciones, alternativas y
+costes.
+Este documento propone un marco multicriterio espacial reproducible para establecer prioridades
+de intervención. Combina diagnóstico territorial, evaluación de emplazamientos, normalización,
+ponderación explícita, análisis de sensibilidad y seguimiento posterior. El objetivo es que un
+municipio pueda explicar por qué un tramo recibe prioridad y qué información falta antes de
+aprobar la plantación.
+CLAVE
+El modelo distingue la necesidad territorial (dónde hacen falta beneficios), la viabilidad
+(dónde puede vivir un árbol) y la decisión presupuestaria (qué combinación de
+intervenciones conviene ejecutar). Un valor alto en la primera no sustituye la segunda.
+Alcance y naturaleza del documento
+Paper técnico de metodología aplicada. Las fuentes científicas y normativas se identifican en las
+referencias. Los pesos, umbrales de ejemplo y datos numéricos son ilustrativos y no constituyen
+una calibración universal. La conexión con VISAR® y LAM OS® se presenta como propuesta de
+aplicación técnica, sin atribuir a las plataformas resultados empíricos ni validaciones que no se
+documenten.
+Contenido
+Sección
+Página
+1. Evidencia y objetivos de decisión
+03
+2. Unidad espacial y fuentes
+04
+3. Factibilidad y criterios
+05–06
+4. Ejemplo reproducible y sensibilidad
+07–08
+5. Priorización de una cartera de proyectos
+09
+6. Implantación, validación y seguimiento
+10
+Referencias y nota editorial
+11
+
+===== PAGINA 3 =====
+LAM OS® TECHNICAL PAPERS
+005  /  2027
+01 / FUNDAMENTO
+Del número de árboles al beneficio
+situado
+LOS ÁRBOLES MÁGICOS®  |  LAMOSTP-005-2027
+03 / 11
+Los árboles urbanos contribuyen al confort térmico mediante sombra y evapotranspiración. La
+magnitud del efecto depende de la estructura de copa, la disponibilidad hídrica, el contexto
+construido, el clima y la hora. Ziter et al. [1] midieron temperatura del aire a distintas escalas
+espaciales y observaron que la interacción entre copa y superficies impermeables varía entre día y
+noche. No cabe, por tanto, aplicar una reducción térmica fija por árbol.
+El reparto de los beneficios también importa. McDonald et al. [2], en una investigación sobre
+ciudades estadounidenses, detectaron asociaciones entre cobertura arbórea, renta y temperatura
+superficial. Es una evidencia de desigualdad territorial en ese ámbito geográfico, no una relación
+automáticamente extrapolable a todas las ciudades españolas.
+La regla 3-30-300 propuesta por Konijnendijk [3] vincula presencia de árboles próximos, cobertura
+de copas en el barrio y acceso a espacios verdes. Es una orientación para la planificación, no una
+garantía de sombra peatonal en un recorrido ni un requisito legal municipal automático. La
+visibilidad desde una vivienda debe distinguirse de un recuento en un radio y la proximidad a una
+zona verde debe medirse por una red de accesos practicables.
+Marco de decisión espacial
+La evaluación multicriterio basada en SIG organiza alternativas, atributos, preferencias y
+restricciones [4]. El resultado constituye una ayuda a la decisión, no una decisión autónoma. Los
+municipios definen objetivos, explicitan la forma de valorarlos y conservan la capacidad de resolver
+conflictos entre protección del arbolado, movilidad, patrimonio, agua y presupuesto.
+El Reglamento (UE) 2024/1991 sobre restauración de la naturaleza establece en su artículo 8
+objetivos de superficie verde urbana y cobertura de copas referidos a ámbitos y escalas específicos
+[5]. No impone por sí mismo la localización de cada árbol. Un modelo municipal documentado
+puede apoyar su planificación y seguimiento sin confundir los indicadores locales con los
+indicadores exigidos por el Reglamento.
+IMPLICACIÓN PRÁCTICA
+La cantidad de árboles plantados es un indicador de actividad. La copa establecida, su
+supervivencia y la sombra que alcanza lugares de uso humano en condiciones definidas son
+indicadores distintos; deben medirse y comunicarse separadamente.
+
+===== PAGINA 4 =====
+LAM OS® TECHNICAL PAPERS
+005  /  2027
+02 / DATOS
+Del tejido urbano al punto de plantación
+Una unidad de análisis coherente evita aplicar a una acera lo que solo sabemos del barrio.
+LOS ÁRBOLES MÁGICOS®  |  LAMOSTP-005-2027
+04 / 11
+La unidad de diagnóstico puede ser el tramo de calle, preferiblemente diferenciado por acera y
+conectado a cruces. Cuando faltan geometrías peatonales, el eje viario solo es un sustituto
+provisional. Cada tramo debe tener un identificador estable, longitud, geometría, fecha de datos y
+vínculo a sus posibles emplazamientos. La unidad de autorización es distinta: el punto o superficie
+concreta de plantación, comprobada sobre el terreno.
+Capa
+Uso / resolución o unidad
+Control de calidad
+Inventario / copa
+Árbol, m² de copa y estado
+Fecha, precisión y árboles ausentes
+Ortoimagen, LiDAR
+Copa, edificios, alturas y geometría
+Año de vuelo, oclusiones, contraste
+local
+Sentinel-2
+Vegetación y humedad relativa;
+bandas a 10/20 m [6]
+Nubes, estación y píxeles mixtos
+Red peatonal
+Aceras, cruces, accesos; m y
+minutos
+Continuidad real y accesibilidad
+Clima y exposición
+Hora, radiación, temperaturas,
+geometría de sombra
+Resolución y tipo de temperatura
+Demografía / uso
+Datos agregados; equipamientos y
+demanda
+Representatividad, privacidad y fecha
+Servicios y suelo
+Redes, propiedad, subsuelo, riego,
+hidráulica
+Confirmación del gestor y visita
+La temperatura superficial captada por un sensor no equivale a temperatura del aire ni al confort de
+una persona. NDVI es un indicador espectral de vegetación y no identifica por sí solo número de
+árboles, especie, volumen de suelo o sombra disponible. El NDMI emplea una banda del infrarrojo
+de onda corta de resolución nativa inferior a la del rojo; cualquier remuestreo debe etiquetarse. La
+presencia de arbolado también puede quedar oculta por sombras y geometrías compactas.
+TRAZABILIDAD
+Conservar original, fuente, licencia, fecha, resolución, sistema de referencia y método de
+transformación de cada capa. Registrar ausencias como «desconocido», nunca como valor
+cero por defecto.
+
+===== PAGINA 5 =====
+LAM OS® TECHNICAL PAPERS
+005  /  2027
+03 / FACTIBILIDAD
+El mapa de necesidad no concede
+permiso
+LOS ÁRBOLES MÁGICOS®  |  LAMOSTP-005-2027
+05 / 11
+La planificación en dos etapas evita que una necesidad extrema compense una incompatibilidad
+física. Primero se delimita el área de búsqueda y se identifican restricciones determinantes;
+después se comparan los emplazamientos técnicamente posibles. Si la información es insuficiente,
+se clasifica la alternativa como pendiente de inspección, no como apta.
+Control no compensable
+Comprobación antes de autorizar
+Uso y titularidad
+Compatibilidad urbanística, acceso, permiso y gestión del espacio.
+Accesibilidad y seguridad
+Continuidad, anchura y condiciones aplicables del itinerario peatonal;
+visibilidad y cruces [7].
+Infraestructuras
+Servicios aéreos y enterrados, drenaje y distancia a elementos sensibles
+según gestor competente.
+Suelo y agua
+Espacio radicular útil, compactación, drenaje, disponibilidad hídrica y
+posibilidad de implantación.
+Copa adulta
+Compatibilidad de especie, porte, edificios, circulación, mantenimiento y
+clima futuro.
+Arbolado existente
+Evitar pérdida injustificada de ejemplares y daños a raíces; conservar
+primero cuando sea viable.
+Tres salidas de la evaluación
+APTO
+Todas las condiciones críticas
+comprobadas.
+CONDICIONAL
+Requiere inspección, dato o
+adaptación de diseño.
+NO APTO
+Incompatibilidad crítica no
+resuelta.
+Figura 1. Cribado previo de alternativas. Una condición pendiente bloquea la autorización, no su estudio. Elaboración
+propia.
+En España, la Orden TMA/851/2021 fija condiciones básicas para los espacios públicos urbanizados
+[7]. Su aplicación debe comprobarse junto a normativa autonómica y local, geometría real y
+circunstancias del proyecto. El modelo no sustituye el proyecto técnico, la autorización ni la
+inspección sobre el terreno.
+
+===== PAGINA 6 =====
+LAM OS® TECHNICAL PAPERS
+005  /  2027
+04 / CRITERIOS
+Convertir objetivos en variables
+comparables
+LOS ÁRBOLES MÁGICOS®  |  LAMOSTP-005-2027
+06 / 11
+Se propone un conjunto reducido de criterios para evitar confundir cantidad de variables con calidad
+del modelo. La importancia de un criterio se debe debatir con técnicos, responsables y población
+afectada. Antes de ponderar, revisar correlaciones: déficit de copa, NDVI y temperatura pueden
+representar parcialmente un mismo fenómeno. Si se incorporan varios indicadores relacionados,
+agruparlos o justificar su aportación adicional.
+Criterio
+Variable indicativa (0–1)
+Interpretación / sentido
+D · Déficit de sombra
+Proporción sin sombra sobre la ruta en
+horas críticas
+Mayor valor = mayor necesidad
+E · Exposición térmica
+Índice de exposición relativo a un
+periodo definido
+Mayor valor = mayor necesidad
+V · Vulnerabilidad y uso
+Combinación documentada de
+demanda y vulnerabilidad
+Mayor valor = mayor prioridad
+F · Aptitud residual
+Calidad del emplazamiento tras
+superar restricciones
+Mayor valor = mejor potencial
+Normalización e interpretación
+Si x es un indicador de beneficio creciente, se emplea n = máx(0, mín(1, (x − L)/(U − L))). L y U son
+límites de referencia fijados antes de comparar; en criterios decrecientes se utiliza 1 − n. Si U = L,
+se omite o redefine el criterio y se deja constancia. Para un indicador ya expresado como proporción
+puede no hacer falta una segunda transformación.
+La escala debe mantenerse constante entre fechas cuando se quiera medir evolución. Ajustarla de
+nuevo al mínimo y máximo de cada muestra puede alterar prioridades sin que haya cambiado la
+calle. Documentar también la agregación espacial: una media del distrito puede ocultar un cruce
+desprotegido.
+Ponderación de criterios
+La combinación lineal ponderada permite descomponer el resultado por criterio. Con pesos no
+negativos que suman uno, se calcula P = wD·D + wE·E + wV·V + wF·F. Es un índice ordinal o
+comparativo bajo las hipótesis adoptadas; P = 0,80 no significa una probabilidad del 80% de éxito ni
+un beneficio monetario equivalente.
+CLAVE
+Un índice compensatorio es válido únicamente tras aplicar restricciones no compensables.
+Los pesos son preferencias explícitas y revisables, no constantes ecológicas.
+
+===== PAGINA 7 =====
+LAM OS® TECHNICAL PAPERS
+005  /  2027
+05 / EJEMPLO
+Tres alternativas, una decisión
+explicable
+Todos los valores y costes son sintéticos; no representan una ciudad, cliente ni resultado de VISAR®.
+LOS ÁRBOLES MÁGICOS®  |  LAMOSTP-005-2027
+07 / 11
+Se comparan tres posiciones aptas en tramos diferentes. El déficit de sombra D se mide como
+fracción de longitud peatonal sin sombra en una franja definida; E y V son puntuaciones
+normalizadas; F expresa la aptitud residual del emplazamiento. Una cuarta posición D-04 queda
+excluida por conflicto de servicios no resuelto. El modelo no asigna prioridad de ejecución a esa
+posición.
+Alternativa
+D
+E
+V
+F
+Coste hipotético
+A · Escolar
+0,90
+0,80
+0,85
+0,60
+2.400 €
+B · Intercambio
+0,65
+0,90
+0,95
+0,80
+2.800 €
+C · Paseo
+0,70
+0,55
+0,45
+0,95
+1.900 €
+Escenario base: wD = 0,35; wE = 0,25; wV = 0,25; wF = 0,15. Los pesos suman 1. El coste no forma
+parte del índice y se incorpora después como restricción de presupuesto. Para A, P = 0,35·0,90 +
+0,25·0,80 + 0,25·0,85 + 0,15·0,60 = 0,8175. El mismo cálculo da 0,8100 para B y 0,6375 para C.
+A
+0,8175
+B
+0,8100
+C
+0,6375
+D · sombra
+E · exposición
+V · equidad
+F · aptitud
+Figura 2. Aportaciones ponderadas al índice base. La longitud de cada segmento corresponde a w × puntuación.
+Elaboración propia.
+A resulta primera por un margen de 0,0075 sobre B; esa diferencia es insuficiente para afirmar una
+superioridad robusta. El resultado debe abrir una comparación de escenarios, no cerrar de forma
+automática la decisión. C presenta menor necesidad según estas preferencias y mejor aptitud
+residual.
+
+===== PAGINA 8 =====
+LAM OS® TECHNICAL PAPERS
+005  /  2027
+06 / SENSIBILIDAD
+Qué cambia cuando cambian las
+prioridades
+LOS ÁRBOLES MÁGICOS®  |  LAMOSTP-005-2027
+08 / 11
+El análisis de sensibilidad cuantifica hasta qué punto el orden depende de las preferencias del
+decisor. Se proponen tres escenarios ilustrativos con pesos normalizados. La comparación conserva
+idénticas alternativas, indicadores y restricciones; solo cambian los pesos.
+Escenario
+Pesos D/E/V/F
+A
+B
+C
+1º
+Base
+35 / 25 / 25 / 15
+0,8175
+0,8100
+0,6375
+A
+Equidad
+25 / 25 / 35 / 15
+0,8125
+0,8400
+0,6125
+B
+Aptitud
+25 / 20 / 15 / 40
+0,7525
+0,8050
+0,7325
+B
+Base
+Equidad
+Aptitud
+1º
+2º
+3º
+A
+A
+A
+B
+B
+B
+C
+C
+C
+Figura 3. Evolución del rango de las alternativas al cambiar los pesos. A y B intercambian posiciones; no se trata de
+incertidumbre estadística. Elaboración propia.
+Datos incompletos y márgenes de decisión
+Si en A el indicador V es desconocido, no debe asignársele cero. Dadas las otras puntuaciones, P
+queda entre 0,6050 y 0,8550 al variar V de 0 a 1. Este intervalo contiene el valor base de B. El
+tramo A requiere datos adicionales antes de establecer una prioridad inequívoca. Otra opción es
+declarar una comparación parcial de criterios, dejando explícito que ya no es comparable con el
+índice completo.
+En una aplicación real se pueden variar conjuntamente pesos, error de las capas y supuestos de
+crecimiento o supervivencia, con intervalos justificados, no arbitrarios. Registrar la frecuencia de
+pertenencia al conjunto de prioridades y el cambio de rango, además del índice puntual. Cuando
+dos opciones son indistinguibles dentro de la incertidumbre, conviene formar un grupo de prioridad
+compartida.
+
+===== PAGINA 9 =====
+LAM OS® TECHNICAL PAPERS
+005  /  2027
+07 / CARTERA
+Priorizar un programa, no una lista
+infinita
+LOS ÁRBOLES MÁGICOS®  |  LAMOSTP-005-2027
+09 / 11
+Una puntuación por emplazamiento no basta para decidir un programa anual. El presupuesto, la
+capacidad efectiva de mantenimiento, la continuidad de itinerarios y la distribución territorial deben
+considerarse conjuntamente. El objetivo puede ser maximizar la utilidad relativa del conjunto
+elegido, pero sumar índices presupone una escala comparable y beneficios independientes. Si dos
+árboles sombrean la misma superficie en el mismo horario, el beneficio combinado debe calcularse
+por la unión de sus áreas de influencia, no por una suma ciega.
+Una restricción presupuestaria explícita
+Retomando el ejemplo de la página 7, con un presupuesto hipotético de 4.500 € solo son posibles
+dos emplazamientos simultáneos en la combinación A + C (4.300 €). A + B cuesta 5.200 €; B + C,
+4.700 €. El rango individual A–B–C no implica elegir A y B. Bajo la hipótesis simplificadora de igual
+unidad de beneficio e independencia de alternativas, A + C maximiza la suma de índices entre
+combinaciones asequibles (1,4550). No se trata de una optimización de beneficios físicos reales.
+Combinación
+Coste
+Admisibilidad
+Suma ilustrativa
+A + B
+5.200 €
+No
+1,6275
+A + C
+4.300 €
+Sí
+1,4550
+B + C
+4.700 €
+No
+1,4475
+A / B / C por separado
+≤ 2.800 €
+Sí
+≤ 0,8175
+De la puntuación al programa de gestión
+Una formulación más completa incorpora variables binarias de elección, presupuesto plurianual,
+costes de establecimiento y conservación, recursos hídricos, objetivos mínimos por zona y
+dependencias con actuaciones de movilidad. La diversidad de especies y la adaptación al clima
+deben evaluarse sobre la cartera completa, con información sanitaria y disponibilidad real de
+planta.
+Es conveniente comparar siempre la nueva plantación con alternativas como ampliar alcorques,
+mejorar condiciones edáficas, conservar copa madura, cambiar pavimentos o instalar sombra
+temporal. La sombra obtenida a medio plazo debe estimarse a partir del escenario de copa futura y
+de la probabilidad de establecimiento; una plantación reciente no aporta de inmediato la sombra de
+un árbol adulto.
+CLAVE
+El criterio de éxito debe permanecer ligado al beneficio obtenido y mantenido, no solo al
+número de nuevas plantaciones ni al gasto ejecutado.
+
+===== PAGINA 10 =====
+LAM OS® TECHNICAL PAPERS
+005  /  2027
+08 / IMPLANTACIÓN
+Una propuesta de aplicación en VISAR®
+y LAM OS®
+LOS ÁRBOLES MÁGICOS®  |  LAMOSTP-005-2027
+10 / 11
+Se propone utilizar VISAR® como capa de lectura espacial de necesidades e incorporar las
+alternativas verificadas, su planificación y seguimiento a LAM OS®. Esta arquitectura expresa un
+flujo metodológico para desarrollar o configurar; no acredita que cada función descrita esté
+habilitada, ni implica resultados medidos en municipios.
+01
+LEER
+VISAR®: capas de diagnóstico, tramos, calidad
+y déficit.
+02
+COMPROBAR
+Restricciones, candidatos, inspección y
+compatibilidad.
+03
+DECIDIR
+Índices, escenarios, incertidumbre y selección
+de cartera.
+04
+GESTIONAR
+LAM OS®: registro, programación y
+seguimiento de ejemplares.
+Figura 4. Flujo conceptual de aplicación propuesto. Elaboración propia; no es una captura de las plataformas.
+Validación antes de implantar
+Contrastar cobertura y sombra simulada en una muestra estratificada de tramos, por tipología
+urbana y disponibilidad de datos. Registrar hora solar, fecha, meteorología, geometría y método de
+observación. Evaluar error absoluto de fracción sombreada, discordancia de accesibilidad y falsos
+aptos; fijar criterios de aceptación con el municipio antes de observar resultados. Comparar
+prioridades con una regla simple (p. ej., solo déficit de copa) para estimar la utilidad adicional del
+modelo completo.
+Tras plantar, conservar coordenadas y fecha, especie, tamaño, desviaciones respecto del diseño,
+riego y mantenimiento. Revisar establecimiento, mortalidad y cobertura a intervalos acordados;
+medir sombra y uso en condiciones comparables con la línea base. Las diferencias no demuestran
+causalidad por sí solas: los cambios de clima, movilidad o entorno pueden exigir controles
+adicionales.
+GOBERNANZA
+Publicar versiones, pesos, exclusiones, calidad de datos y resultados de revisión. Cualquier
+excepción al orden propuesto debe quedar motivada y fechada.
+
+===== PAGINA 11 =====
+LAM OS® TECHNICAL PAPERS
+005  /  2027
+REFERENCIAS
+Bibliografía y documentación normativa
+LOS ÁRBOLES MÁGICOS®  |  LAMOSTP-005-2027
+11 / 11
+[1] Ziter, C. D., Pedersen, E. J., Kucharik, C. J. y Turner, M. G. (2019). Scale-dependent interactions
+between tree canopy cover and impervious surfaces reduce daytime urban heat during summer.
+Proceedings of the National Academy of Sciences, 116(15), 7575–7580.
+https://doi.org/10.1073/pnas.1817561116
+[2] McDonald, R. I. et al. (2021). The tree cover and temperature disparity in US urbanized areas:
+Quantifying the association with income across 5,723 communities. PLOS ONE, 16(4), e0249715.
+https://doi.org/10.1371/journal.pone.0249715
+[3] Konijnendijk, C. C. (2023). Evidence-based guidelines for greener, healthier, more resilient
+neighbourhoods: Introducing the 3-30-300 rule. Journal of Forestry Research, 34, 821–830.
+https://doi.org/10.1007/s11676-022-01523-z
+[4] Malczewski, J. (2006). GIS-based multicriteria decision analysis: a survey of the literature. International
+Journal of Geographical Information Science, 20(7), 703–726.
+https://doi.org/10.1080/13658810600661508
+[5] Unión Europea (2024). Reglamento (UE) 2024/1991 del Parlamento Europeo y del Consejo, de 24 de
+junio de 2024, relativo a la restauración de la naturaleza. Artículo 8.
+https://eur-lex.europa.eu/eli/reg/2024/1991/oj
+[6] Copernicus Data Space Ecosystem. Sentinel-2: documentación de productos y resolución espacial.
+Consulta: enero de 2027.
+https://documentation.dataspace.copernicus.eu/Data/Sentinel2.html
+[7] España (2021). Orden TMA/851/2021, de 23 de julio, de condiciones básicas de accesibilidad y no
+discriminación para el acceso y la utilización de los espacios públicos urbanizados. BOE.
+https://www.boe.es/buscar/act.php?id=BOE-A-2021-13488
+Cita recomendada
+Martínez Gaitán, Ó. (2027). ¿Dónde plantar el próximo árbol? Modelos multicriterio de decisión urbana.
+LAM OS® Technical Papers, 005, versión 1.0. Los Árboles Mágicos®. LAMOSTP-005-2027.
+Documento técnico de la serie editorial LAM OS®. Metodología ilustrativa y figuras de elaboración propia; no
+presenta resultados de una campaña experimental ni se declara revisión científica externa. Enero de 2027.
+www.losarbolesmagicos.es

@@ -1,0 +1,4 @@
+escenario;w_D;w_E;w_V;w_F;descripcion
+Base;0.35;0.25;0.25;0.15;Ejemplo del paper, ilustrativo
+Equidad;0.25;0.25;0.35;0.15;Ejemplo del paper, mayor peso a vulnerabilidad y uso
+Aptitud;0.25;0.20;0.15;0.40;Ejemplo del paper, mayor peso a aptitud residual

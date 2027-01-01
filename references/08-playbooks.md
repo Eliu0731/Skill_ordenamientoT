@@ -283,6 +283,22 @@ Recetas paso a paso para las tareas más frecuentes. Usa la referencia indicada 
 
 **No hacer**: confundir PNOT con PNOT aprobado; usar "industrial" como calificación separada; usar el mapa de capacidad de acogida como zonificación; presentar el IDSU como PMOT; omitir EAE; ignorar la revisión técnica del MEPyD; usar límites no oficiales; copiar los mapas de política del PNOT como zonificación local.
 
+## Playbook 13 — Priorizar arbolado urbano y sombra con MCDA
+
+1. **Pregunta y unidad:** define si buscas sombra en un recorrido, confort térmico, cobertura de barrio o una cartera de plantaciones. Trabaja con tramo de calle y acera; identifica por separado la unidad de autorización (punto o superficie que se inspecciona).
+2. **Datos:** inventario y copa, ortoimagen/LiDAR, Sentinel-2 si aporta, red peatonal, clima/exposición, población y uso. Registra fuente, fecha, resolución, CRS y calidad; escribe las ausencias como «desconocido», no como cero.
+3. **Cribado de factibilidad:** aplica las restricciones no compensables (uso/titularidad, accesibilidad y seguridad, servicios, suelo y agua, copa adulta, arbolado existente). Clasifica APTO / CONDICIONAL / NO APTO; lo condicional no se autoriza sin cerrar la condición.
+4. **Criterios:** calcula D (déficit de sombra), E (exposición térmica), V (vulnerabilidad y uso) y F (aptitud residual). Normaliza con límites fijados y documentados; si un criterio tiene `U = L`, redefínelo u omítelo. Revisa correlaciones entre variables.
+5. **Pesos:** acuerda pesos no negativos que sumen 1. Calcula `P = wD D + wE E + wV V + wF F` **solo para alternativas que superaron el cribado**. El índice es comparativo, no una probabilidad.
+6. **Sensibilidad:** repite con escenarios de pesos (base, equidad, aptitud…), errores de capa y valores faltantes. Si el orden cambia, comunica el cambio de preferencias; si dos alternativas son indistinguibles, usa un grupo de prioridad compartida.
+7. **Cartera y presupuesto:** incorpora costes, mantenimiento y restricciones presupuestarias después del índice. No sumes beneficios que se solapan: estima la unión de sombra. Compara plantar con alcorques, suelo, conservación de copa madura, pavimentos o sombra temporal.
+8. **Validación:** contrasta una muestra estratificada antes de implantar; registra hora, fecha, meteorología, geometría y método. Compara con una regla simple para estimar la utilidad del modelo.
+9. **Autorización y seguimiento:** verifica el emplazamiento en campo, el proyecto y la normativa local. Registra plantación, especie, tamaño, riego, mantenimiento, establecimiento, mortalidad y sombra a intervalos comparables.
+
+**Salida:** tabla de candidatos, matriz de criterios, pesos y escenarios, ranking o grupos de prioridad, cartera con presupuesto, ficha de validación y registro de seguimiento. Plantillas: `templates/arbolado-urbano-candidatos.csv`, `templates/arbolado-urbano-escenarios.csv`.
+
+**Trampas:** convertir un mapa de necesidad en permiso; puntuar antes de cribar; asignar cero a un dato faltante; sumar sombra duplicada; ocultar los pesos; presentar un cambio de ranking como error estadístico; prometer sombra inmediata; confundir árboles plantados con copa establecida o sombra útil. Ver `references/16-arbolado-urbano-y-zonas-urbanas.md`.
+
 ## Árbol de decisión rápida
 
 - ¿Tienes datos georreferenciados confiables? **No** → especifica datos necesarios y trabaja con diagnóstico cualitativo; no dibujes falsa precisión. **Sí** → sigue.

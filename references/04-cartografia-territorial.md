@@ -392,6 +392,14 @@ Para análisis de QGIS, ArcGIS Pro/ArcMap, RustGIS, GDAL, PostGIS, GeoPandas y w
 - Web maps si hay recursos: zoom, leyenda, escala, localizador, capas conmutables, formulario; accesible y rápido; no expone datos sensibles.
 - Deja claro qué es información oficial y qué es aporte ciudadano.
 
+### 10.9 Arbolado urbano y sombra
+
+- La unidad de diagnóstico es el tramo de calle, si es posible por acera y conectado a cruces; la unidad de autorización es el punto o superficie que se inspecciona. No cartografíes una decisión de plantación solo a escala de barrio.
+- Separa mapas de **necesidad** (déficit de sombra, exposición, vulnerabilidad/uso) de los de **factibilidad** (restricciones, servicios, suelo, accesibilidad). El mapa de necesidad no concede permiso.
+- Si sintetizas con un índice multicriterio (D/E/V/F), publica pesos, normalización, restricciones previas y escenarios de sensibilidad; no lo presentes como probabilidad ni como beneficio monetario.
+- Representa la factibilidad como APTO / CONDICIONAL / NO APTO, con las condiciones pendientes documentadas. Un condicional no está autorizado.
+- El método, los datos y las trampas están en `16-arbolado-urbano-y-zonas-urbanas.md`; plantillas en `templates/arbolado-urbano-*`.
+
 ## 11. Control de calidad cartográfico
 
 Aplica `templates/checklist-qa-cartografia.md`. Como mínimo:
