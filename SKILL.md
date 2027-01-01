@@ -1,7 +1,7 @@
 ---
 name: ordenamiento-territorial
-description: "Guía integral de ordenamiento territorial basada en Gómez Orea y Gómez Villarino (2013), ampliada con República Dominicana (Ley 368-22, PNOT 2024-2054 y guía PMOT): diagnóstico, unidades de integración, capacidad de acogida, conflictos, escenarios, modelo territorial, zonificación, normativa, EAE y gestión. Con énfasis en cartografía especializada: catálogo de mapas, escalas, CRS, simbología, matrices, layout, QA y trazabilidad."
-keywords: ordenamiento territorial, planificación territorial, POT, PDOT, POU, ordenación del territorio, cartografía temática, SIG, capacidad de acogida, unidades de integración, zonificación, uso del suelo, conflictos territoriales, escenarios, EAE, normativa, atlas de mapas, República Dominicana, Ley 368-22, PNOT, PMOT, IDSU, PMOT General, PMOT Básico, PMOT Mínimo, códigos AMB SE ESP, uso agropecuario
+description: "Guía integral de ordenamiento territorial basada en Gómez Orea y Gómez Villarino (2013), ampliada con República Dominicana (Ley 368-22, PNOT 2024-2054 y guía PMOT): diagnóstico, unidades de integración, capacidad de acogida, conflictos, escenarios, modelo territorial, zonificación, normativa, EAE y gestión. Con énfasis en cartografía especializada: catálogo de mapas, escalas, CRS, simbología, matrices, layout, QA y trazabilidad. Incluye fuentes de datos públicos de RD y del mundo."
+keywords: ordenamiento territorial, planificación territorial, POT, PDOT, POU, ordenación del territorio, cartografía temática, SIG, capacidad de acogida, unidades de integración, zonificación, uso del suelo, conflictos territoriales, escenarios, EAE, normativa, atlas de mapas, República Dominicana, Ley 368-22, PNOT, PMOT, IDSU, PMOT General, PMOT Básico, PMOT Mínimo, códigos AMB SE ESP, uso agropecuario, fuentes de datos, datos abiertos, IDERD, ONE, SIGEO RD, DATAGUA, OpenStreetMap, geoBoundaries, Copernicus
 license: MIT
 ---
 
@@ -16,6 +16,7 @@ Esta skill operacionaliza el método de **Domingo Gómez Orea y Alejandro Gómez
 - Plan de ordenamiento territorial (POT), plan de desarrollo y ordenamiento territorial (PDOT), plan de ordenación urbana/rural (POU), directrices, plan subregional/comarcal, plan de cuenca, plan sectorial con incidencia territorial.
 - Diagnóstico territorial, modelo territorial actual, sistema de asentamientos, canales de relación, conflictos, riesgos, paisaje o diagnóstico integrado.
 - **Cartografía especializada**: catálogo y serie de mapas, mapa de unidades de integración, capacidad de acogida, conflictos, escenarios, modelo objetivo, categorías de ordenación, mapas normativos, atlas, mapas para EAE o para participación.
+- **Búsqueda de datos**: localizar límites, censo, suelos, agua, riesgo, imágenes, infraestructura y estadísticas para un diagnóstico o un mapa; ver `references/15-fuentes-datos-publicos.md`.
 - Evaluación de alternativas, escenarios, indicadores, DAFO, AHP/ELECTRE, programa de intervención, seguimiento.
 - Revisión, auditoría o corrección de un plan o de una serie cartográfica existente.
 - **República Dominicana**: Ley 368-22, PNOT/PRODT/PMOT, IDSU, planes especiales, zonificación de usos preferentes, códigos AMB/SE/ESP, mapas base, uso agropecuario; ver la sección siguiente.
@@ -30,6 +31,21 @@ Lee primero las referencias `10` a `14` y, para detalles, consulta el corpus en 
 - **Cartografía**: usa los códigos **AMB-01…08, SE-01…05, ESP-01…08** y el listado de mapas base de la Herramienta 6, actualizando fuentes e instituciones. La clasificación legal es **urbano, urbanizable, no urbanizable** y la calificación **urbanizado, agropecuario, forestal, minero, costero-marino, servicios especiales, áreas protegidas**; "industrial" es un **tipo de uso urbanizado**, no una calificación separada. Ver `13-rd-codigos-mapas.md` y `14-rd-usos-suelo-agropecuario.md`.
 - **EAE obligatoria** para los planes (Ley 368-22, art. 20.5); participación ciudadana en todas las etapas; validación técnica del MEPyD en PMOT e IDSU; registro en el SNIT.
 - **Estructura de datos**: el SNIT/IGN/ONE/MEPyD son referencias institucionales; verifica límites oficiales y CRS. El PNOT usa WGS84/UTM 19N, pero no asumas que todas las fuentes están en el mismo datum/CRS.
+- **Fuentes geoespaciales**: para límites oficiales (IDERD/ONE), censo, SIGEO RD, minería, parcelas, agua, riesgo, topografía, geología e imágenes, usa la subskill `references/fuentes-datos-publicos/SKILL.md` y el índice `references/15-fuentes-datos-publicos.md`. No confundas estas fuentes de datos con el corpus legal en `references/fuentes-rd/`.
+
+## Fuentes de datos públicos
+
+Antes de construir un diagnóstico o un mapa, localiza la fuente en
+`references/15-fuentes-datos-publicos.md`. Esa referencia integra la subskill
+`fuentes-datos-publicos` y enlaza sus cuatro archivos de detalle: República Dominicana,
+mapa base y población, relieve/suelos/clima y satélite/naturaleza.
+
+La subskill **no contiene los datos**: consulta el servicio en vivo, cita institución,
+producto, licencia y fecha, y respeta captchas, controles de acceso y límites de uso. Un
+servicio que responde no equivale a un dato descargado y validado. El estado de las
+direcciones se comprobó el 1/1/2027 y puede cambiar; si una falla, usa la alternativa
+documentada. Para datos oficiales de República Dominicana, IDERD u ONE tienen prioridad
+sobre los límites globales.
 
 ## La distinción que gobierna todo
 
@@ -76,6 +92,8 @@ Lee primero las referencias `10` a `14` y, para detalles, consulta el corpus en 
 | **RD: códigos de mapas / mapas base** | `13-rd-codigos-mapas.md` | `templates/codigos-informacion-rd.csv`, `templates/catalogo-mapas-base-rd.csv` |
 | **RD: uso agropecuario / cultivos** | `14-rd-usos-suelo-agropecuario.md` | `10-rd-marco-legal-institucional.md` |
 | **RD: buscar detalle en las fuentes** | `references/fuentes-rd/INDICE-FUENTES.md` | `scripts/buscar_rd.py` |
+| **Datos: ¿dónde consigo una capa, cifra o servicio?** | `references/15-fuentes-datos-publicos.md` | `references/fuentes-datos-publicos/SKILL.md` |
+| **RD: límites, censo, SIGEO RD, minería, parcelas** | `references/fuentes-datos-publicos/references/rd.md` | `references/15-fuentes-datos-publicos.md` |
 
 ## Ejemplo trabajado
 
@@ -107,6 +125,7 @@ Para ver una aplicación completa —encuadre de nivel Básico, 7 sistemas, FODA
 - Para ArcMap/ArcGIS Pro, RustGIS, QGIS, GDAL, Python, GeoPandas, PostGIS o web maps, consulta `references/09-ecosistema-herramientas-glosario.md`.
 - Carga las skills de cartografía y GIS apropiadas antes de producir el mapa: patrones como `cartography-geoviz`, `thematic-mapping-methods`, `cartographic-symbology-and-styling`, `cartographic-typography-and-labeling`, `map-qa-and-export`, `qgis-map-workflow`, `multiscale-map-design`, `coordinate-systems-and-crs` o `arcgis-pro-automation`, según disponibilidad.
 - **Para República Dominicana**, usa `scripts/buscar_rd.py` para localizar un término en los textos completos (p. ej. `python scripts/buscar_rd.py "nivel básico" --doc guia2023`). El índice del corpus está en `references/fuentes-rd/INDICE-FUENTES.md`. La búsqueda cita documento y página del PDF; no sustituye la lectura del artículo o de la tabla original.
+- Para **datos geoespaciales y estadísticos**, consulta primero `references/15-fuentes-datos-publicos.md` y la subskill `references/fuentes-datos-publicos/SKILL.md`. Esa subskill es un catálogo de fuentes y reglas de consulta; no contiene datos ni tarifas de descarga.
 - **El libro base no está completo en el archivo aportado**: el PDF llega hasta la página impresa 463; la gestión, la EAE, el apéndice Cuenca y la bibliografía que anuncia el índice no vienen en el archivo. Las secciones correspondientes de esta skill se completan con práctica estándar y se identifican como tales en `references/00-fuente-y-alcance.md`.
 - La **documentación dominicana** está resumida en `10`-`14` y completa (texto extraído de los PDF) en `references/fuentes-rd/`. El PNOT es propuesta inicial para consulta; la Ley 368-22 es la norma vigente. Verifica reglamento, versiones y estado oficial.
 

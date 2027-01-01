@@ -1,8 +1,8 @@
 # Ordenamiento territorial y cartografía especializada
 
-**Skill para DeepSeek Harness · `ordenamiento-territorial` · v1.0.0**
+**Skill para DeepSeek Harness · `ordenamiento-territorial` · v1.1.0**
 
-Convierte el método de Gómez Orea y Gómez Villarino (2013) en un flujo de trabajo para diagnosticar, planificar, cartografiar y gestionar territorios. Incluye el marco legal, institucional y metodológico de **República Dominicana** (Ley 368-22, PNOT 2024-2054, guías PMOT 2016 y 2023), con énfasis en cartografía territorial especializada.
+Convierte el método de Gómez Orea y Gómez Villarino (2013) en un flujo de trabajo para diagnosticar, planificar, cartografiar y gestionar territorios. Incluye el marco legal, institucional y metodológico de **República Dominicana** (Ley 368-22, PNOT 2024-2054, guías PMOT 2016 y 2023), con énfasis en cartografía territorial especializada, y un catálogo de **fuentes de datos públicos** de República Dominicana y del mundo.
 
 ## Alcance y limitaciones
 
@@ -12,6 +12,7 @@ Convierte el método de Gómez Orea y Gómez Villarino (2013) en un flujo de tra
 - La **Ley 368-22** está vigente, pero su reglamento, normas subsidiarias y desarrollos posteriores deben verificarse.
 - La **Guía PMOT 2023** es la versión metodológica actualizada; la **Guía 2016** se conserva por su caja de herramientas.
 - Los datos del **ejemplo trabajado son ficticios** y solo ilustran el método.
+- Las direcciones de las fuentes de datos se comprobaron el **1 de enero de 2027**; los servicios, licencias y estados pueden cambiar. La subskill de fuentes no contiene los datos: hay que consultarlos en el servicio original.
 
 ## Instalación
 
@@ -57,6 +58,7 @@ Ejemplos de petición:
 - "¿Qué dice la Ley 368-22 sobre la calificación del suelo y quién aprueba el PMOT?"
 - "Extrae del PNOT 2024-2054 las políticas de conservación y resiliencia y sus mapas."
 - "Arma el catálogo de mapas base y los códigos AMB/SE/ESP para el diagnóstico municipal."
+- "¿Dónde consigo los límites oficiales, el censo o las áreas protegidas de República Dominicana para este diagnóstico?"
 
 La entrada canónica para el agente es [`SKILL.md`](SKILL.md).
 
@@ -67,7 +69,7 @@ Para ver cómo se aplica el método de principio a fin, consulta [`examples/pmot
 ## Qué contiene
 
 - [`SKILL.md`](SKILL.md): instrucciones maestras, flujo de trabajo, reglas cartográficas, ruta RD y rutas de lectura.
-- [`references/`](references/): 15 documentos de trabajo.
+- [`references/`](references/): 16 documentos de trabajo.
   - `00-fuente-y-alcance.md`: obra, cobertura real del PDF, documentación RD, escalas, advertencias.
   - `01-marco-conceptual.md`: sistema territorial, modelo, principios, objetivos.
   - `02-proceso-y-metodologia.md`: fases, equipo, marco legal-institucional, participación.
@@ -83,6 +85,8 @@ Para ver cómo se aplica el método de principio a fin, consulta [`examples/pmot
   - `12-rd-pnot-2024-2054.md`: PNOT 2024-2054 (propuesta inicial para consulta), diagnóstico, escenarios, mapas 1-3, políticas.
   - `13-rd-codigos-mapas.md`: 21 códigos AMB/SE/ESP, mapas base, cartografía y estilo PNOT.
   - `14-rd-usos-suelo-agropecuario.md`: art. 49 y clasificación de cultivos dominicanos.
+  - `15-fuentes-datos-publicos.md`: puente a la subskill de fuentes; índices de primera opción para RD y mundo, reglas de consulta y cita.
+- [`references/fuentes-datos-publicos/`](references/fuentes-datos-publicos/): subskill `fuentes-datos-publicos`, con su [`SKILL.md`](references/fuentes-datos-publicos/SKILL.md), cuatro referencias detalladas, el paquete `.skill` y su [`ORIGEN.md`](references/fuentes-datos-publicos/ORIGEN.md).
 - [`references/fuentes-rd/`](references/fuentes-rd/): texto completo extraído de los 8 PDF (Ley, guías, PNOT, nota conceptual, índice comentado, códigos, usos), con [`INDICE-FUENTES.md`](references/fuentes-rd/INDICE-FUENTES.md) y `manifest.json`.
 - [`references/assets/`](references/assets/): imágenes de referencia de los mapas 1-3 del PNOT y de la tabla de niveles del PMOT.
 - [`templates/`](templates/): ficha de mapa, catálogo de mapas, matrices de capacidad y normativa, leyenda orientativa, checklist de QA, `codigos-informacion-rd.csv` y `catalogo-mapas-base-rd.csv`.
@@ -99,6 +103,8 @@ La documentación dominicana se incorporó como texto extraído en [`references/
 
 El libro base y su texto no se distribuyen con la skill. Las referencias a figuras y epígrafes son citas metodológicas. Consulta los créditos y condiciones de las fuentes oficiales en [`NOTICE.md`](NOTICE.md).
 
+Para localizar **datos geoespaciales y estadísticos**, consulta [`references/15-fuentes-datos-publicos.md`](references/15-fuentes-datos-publicos.md). La subskill incorporada proviene de [Skill_datosgeo_rd](https://github.com/Eliu0731/Skill_datosgeo_rd) y conserva sus cuatro referencias (República Dominicana, mapa base, terreno/clima y satélite/naturaleza). No contiene datos: cada consulta se hace en el servicio original y se cita con institución, producto, licencia y fecha.
+
 ## Uso de los scripts
 
 ```bash
@@ -112,12 +118,12 @@ Los scripts usan solo la biblioteca estándar de Python. `check_gpkg.py` es de s
 
 ## Licencia
 
-MIT para el contenido original de esta skill. El libro de Gómez Orea y Gómez Villarino mantiene sus derechos de autor. Los documentos oficiales dominicanos y las imágenes tomadas de ellos conservan su condición: los textos extraídos se incluyen como referencia de trabajo y deben citarse con su fuente. Consulta [`NOTICE.md`](NOTICE.md).
+MIT para el contenido original de esta skill. El libro de Gómez Orea y Gómez Villarino mantiene sus derechos de autor. Los documentos oficiales dominicanos y las imágenes tomadas de ellos conservan su condición: los textos extraídos se incluyen como referencia de trabajo y deben citarse con su fuente. La subskill `fuentes-datos-publicos` conserva la atribución de su repositorio de origen; su licencia no consta en ese repositorio. Consulta [`NOTICE.md`](NOTICE.md).
 
 ## Cómo citar
 
 ```text
-Eliu0731. (2027). ordenamiento-territorial (v1.0.0) [Skill para DeepSeek Harness].
+Eliu0731. (2027). ordenamiento-territorial (v1.1.0) [Skill para DeepSeek Harness].
 GitHub. https://github.com/Eliu0731/Skill_ordenamientoT
 ```
 

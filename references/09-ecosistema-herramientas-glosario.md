@@ -144,6 +144,7 @@ Con ArcMap/ArcGIS, presta atención a las advertencias de capas rotas, rutas rel
 - `references/assets/`: mapas PNOT 1-3 y tablas de niveles del PMOT.
 - `templates/codigos-informacion-rd.csv` y `templates/catalogo-mapas-base-rd.csv`.
 - Las instituciones y fuentes históricas de la guía 2016 deben verificarse y actualizarse a las actuales (MMARN, INDRHI, INAP, IGN, ONE, MEPyD, etc.).
+- El catálogo actualizado de servicios y fuentes de datos geoespaciales y estadísticas está en `references/15-fuentes-datos-publicos.md` y en la subskill `references/fuentes-datos-publicos/` (comprobado el 1/1/2027).
 
 ## 5. Errores de herramientas que conviene anticipar
 

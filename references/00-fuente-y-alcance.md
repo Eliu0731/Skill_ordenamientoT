@@ -42,6 +42,20 @@ Además se incluyen `references/fuentes-rd/INDICE-FUENTES.md`, `references/fuent
 
 **No confundas estados**: la Ley 368-22 es la norma vigente; el PNOT 2024-2054 es un documento de consulta; la guía 2023 es la versión metodológica actualizada; la guía 2016 y las herramientas asociadas son apoyo histórico. Verifica reglamento, versiones y publicación oficial antes de citar como definitivo.
 
+## Fuentes de datos públicos (2027)
+
+En la versión 1.1.0 se incorporó la subskill `fuentes-datos-publicos`, procedente de
+<https://github.com/Eliu0731/Skill_datosgeo_rd>, como catálogo de direcciones y reglas para
+localizar datos geoespaciales y estadísticos de República Dominicana y del mundo. Vive en
+`references/fuentes-datos-publicos/` y se presenta en la referencia
+`15-fuentes-datos-publicos.md`.
+
+No contiene los datos ni sustituye a los servicios originales: las direcciones se
+comprobaron el 1/1/2027 y pueden cambiar. No confundas `references/fuentes-rd/` (corpus de
+textos legales y de planificación) con `references/fuentes-datos-publicos/` (dónde
+encontrar capas, cifras y servicios). Para un producto cartográfico, registra siempre
+institución, producto, fecha de consulta, licencia, CRS y escala de la fuente.
+
 ## Qué aporta el libro (y qué no)
 
 **Sí aporta:**

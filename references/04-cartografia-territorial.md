@@ -525,7 +525,7 @@ Esta sección no sustituye los estándares anteriores: los aterriza en el marco 
 
 ### 15.3 Mapas base y productos del PMOT
 
-- **Base**: límites oficiales (IGN) y validados; división político-administrativa; ortofoto; hidrografía; red vial; curvas de nivel; asentamientos; equipamientos y servicios; límites urbanos; áreas protegidas; riesgos.
+- **Base**: límites oficiales (IGN/IDERD) y validados; división político-administrativa; ortofoto; hidrografía; red vial; curvas de nivel; asentamientos; equipamientos y servicios; límites urbanos; áreas protegidas; riesgos. Para localizar las fuentes y servicios de estas capas, consulta `15-fuentes-datos-publicos.md`; verifica siempre CRS, fecha y licencia.
 - **Diagnóstico**: 7 sistemas (o los ítems del nivel), análisis externo, FODA, matriz de problemas, mapa de problemas; mapas temáticos con su fuente.
 - **Prospectiva**: escenarios tendencial/deseable/factible y visión; mapas de escenario.
 - **PMOT**: clasificación y calificación; zonificación de usos preferentes; alineaciones y rasantes; normativa de edificación/urbanización; planes especiales/parciales; equipamientos, red vial y transporte; densidades, alturas y parámetros; patrimonio.

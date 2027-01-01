@@ -2,6 +2,31 @@
 
 Todos los cambios relevantes de la skill se registran en este archivo.
 
+## [1.1.0] - 2027-01-01
+
+### Añadido
+
+- Subskill `fuentes-datos-publicos` incorporada desde <https://github.com/Eliu0731/Skill_datosgeo_rd>:
+  índice propio, cuatro referencias (República Dominicana, mundo base, terreno/clima,
+  satélite/naturaleza) y el paquete `fuentes-datos-publicos.skill`.
+- Nueva referencia `15-fuentes-datos-publicos.md`, con primeras opciones para RD y mundo,
+  reglas de consulta, cita, licencia y estado de los servicios.
+- Ruta rápida y sección de fuentes de datos en `SKILL.md`; ejemplos y documentación en el
+  README.
+- Nota de origen `references/fuentes-datos-publicos/ORIGEN.md`.
+
+### Cambios
+
+- La descripción de la skill ahora incluye las fuentes de datos públicos.
+- El README pasa a v1.1.0 y describe la relación entre el corpus legal (`fuentes-rd`) y el
+  catálogo de fuentes de datos (`fuentes-datos-publicos`).
+
+### Notas
+
+- La subskill de fuentes no contiene datos: son direcciones, reglas y estados comprobados
+  el 1 de enero de 2027. Los servicios pueden cambiar.
+- El repositorio de origen no declara una licencia; se conserva la atribución.
+
 ## [1.0.0] - 2027-01-01
 
 ### Añadido
