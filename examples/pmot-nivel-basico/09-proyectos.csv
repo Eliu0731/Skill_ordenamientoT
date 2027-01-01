@@ -1,0 +1,7 @@
+id;proyecto;lineamiento;objetivo;ubicacion;horizonte;costo_estimado_RD;responsable;indicador
+P-01;Restauración del corredor ripario y bosque de galería;L3;OE3;F1;2027-2030;45000000;OPU / MMARN;ha restauradas
+P-02;Planta de tratamiento de aguas residuales y drenaje pluvial;L1;OE1;U1;2027-2030;120000000;OPU / INAPA / INDRHI;hogares con tratamiento
+P-03;Agroforestería y agricultura climáticamente inteligente;L4;OE5;A1;2027-2032;35000000;OPU / Ministerio de Agricultura;ha con agroforestería
+P-04;Mejora de caminos rurales y transporte público;L2;OE4;A1 / U1;2028-2032;80000000;OPU / MOPC;km mejorados
+P-05;Centro de acopio y valorización de residuos sólidos;L5;OE6;U2;2028-2031;55000000;OPU;porcentaje de residuos valorizados
+P-06;Fortalecimiento de la OPU y sistema de información territorial;L5;OE6;U1;2027-2028;12000000;OPU / MEPyD;indicadores con seguimiento

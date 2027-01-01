@@ -1,0 +1,6 @@
+unidad_id;unidad;conservacion;agricultura;ganaderia;recreacion;urbanizacion;industria;turismo
+U01;Bosque de galería y ripario;V;Cl;Cl;Cl;I;I;Cl
+U02;Llanura aluvial de cultivos;Cs;V;Cs;Cs;Cl;I;Cs
+U03;Pastizales y matorrales;Cs;Cs;V;Cs;Cl;Cl;Cl
+U04;Núcleo urbano consolidado;I;NA;I;Cl;V;Cl;Cs
+U05;Humedal y llanura de inundación;V;I;I;Cl;I;I;EIA

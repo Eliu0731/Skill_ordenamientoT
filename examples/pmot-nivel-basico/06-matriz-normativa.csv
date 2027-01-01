@@ -1,0 +1,18 @@
+zona;actividad;estado;condiciones;norma_ref
+F1;Conservación de ecosistemas;Propiciado;;N-01
+F1;Senderismo;Permitido con limitaciones;Solo por senderos autorizados;N-01
+F1;Agricultura;Prohibido;;N-01
+F1;Urbanización;Prohibido;;N-01
+F1;Minería;Prohibido;;N-01
+A1;Agricultura;Propiciado;Con buenas prácticas y sin afectar la franja ripícola;N-02
+A1;Ganadería;Permitido con limitaciones;Respetar capacidad de carga y 65 m de cauces;N-02
+A1;Agroindustria;Permitido con limitaciones;Solo pequeña escala y con tratamiento de residuos;N-02
+A1;Urbanización;Prohibido;Salvo interés público justificado y con EIA;N-02
+U1;Vivienda;Propiciado;Dentro del perímetro y con servicios;N-03
+U1;Comercio;Permitido;Escala compatible;N-03
+U1;Industria;Sometido a EIA;Solo talleres de bajo impacto;N-03
+U1;Conservación;Permitido con limitaciones;Áreas verdes y corredores;N-03
+U2;Urbanización;Propiciado;Con plan parcial y servicios;N-04
+U2;Vivienda;Propiciado;Densidad y altura según N-04;N-04
+U2;Industria;Prohibido;Salvo servicios de bajo impacto;N-04
+U2;Usos agropecuarios;No aplica;Suelo destinado a expansión urbana;N-04

@@ -77,6 +77,10 @@ Lee primero las referencias `10` a `14` y, para detalles, consulta el corpus en 
 | **RD: uso agropecuario / cultivos** | `14-rd-usos-suelo-agropecuario.md` | `10-rd-marco-legal-institucional.md` |
 | **RD: buscar detalle en las fuentes** | `references/fuentes-rd/INDICE-FUENTES.md` | `scripts/buscar_rd.py` |
 
+## Ejemplo trabajado
+
+Para ver una aplicación completa —encuadre de nivel Básico, 7 sistemas, FODA, capacidad, zonificación, matriz normativa, catálogo de mapas, ficha, proyectos, indicadores y mapa— consulta `examples/pmot-nivel-basico/README.md`. El caso es ficticio y sirve de plantilla de salida, no de dato oficial.
+
 ## Reglas no negociables de cartografía
 
 1. **Un mapa = una pregunta de decisión.** Si no sabes para qué decide el lector, no dibujes. Define fase, pregunta, escala, unidad de análisis y entregable antes de abrir el SIG.

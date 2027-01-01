@@ -1,0 +1,24 @@
+codigo;mapa;pregunta_de_decision;fase;escala;base_rd;obligatorio;estado
+C00;Contexto y límites;¿Dónde se ubica y cuáles son sus límites?;Diagnóstico;1:50.000;ESP-01 / límites IGN;Sí;v01
+C01;Base topográfica y ortofoto;¿Cuál es el soporte físico actualizado?;Diagnóstico;1:25.000;Herramienta 6;Sí;v01
+D10;Unidades ambientales;¿Qué unidades de integración organizan el diagnóstico?;Diagnóstico;1:25.000;AMB-01 a AMB-06;Sí;v01
+D12;Riesgo e inundación;¿Dónde se concentra la exposición?;Diagnóstico;1:25.000;AMB-07;Sí;v01
+D14;Capacidad de acogida;¿Qué usos admite cada unidad?;Diagnóstico;1:25.000;D10 + 04-capacidad.csv;Sí;v01
+D15;Conflictos;¿Dónde choca el uso actual con la capacidad?;Diagnóstico;1:25.000;D14 + uso actual;Sí;v01
+S20;Población y condiciones de vida;¿Dónde y cómo vive la población?;Diagnóstico;1:25.000;SE-01, SE-02;Sí;v01
+S21;Actividades económicas;¿Dónde se localiza la base productiva?;Diagnóstico;1:25.000;SE-03;Sí;v01
+S22;Asentamientos y equipamientos;¿Qué servicios y equipamientos tiene cada núcleo?;Diagnóstico;1:25.000;ESP-02, ESP-04, ESP-05;Sí;v01
+S23;Movilidad y conectividad;¿Cómo se conecta el municipio?;Diagnóstico;1:25.000;ESP-04;Sí;v01
+S24;Afecciones y patrimonio;¿Qué condicionantes legales y patrimoniales existen?;Diagnóstico;1:25.000;AMB-08, ESP-07;Sí;v01
+I30;Modelo territorial actual;¿Cómo funciona hoy el sistema?;Integración;1:25.000;Síntesis del diagnóstico;Sí;v01
+I31;Problemas localizados;¿Dónde se localizan los problemas?;Integración;1:25.000;FODA y 02-diagnostico.md;Sí;v01
+F40;Escenario tendencial;¿Qué pasaría sin intervenir?;Prospectiva;1:25.000;Tendencias;Sí;v01
+F41;Escenario posible o factible;¿Qué escenario consensuamos?;Prospectiva;1:25.000;Participación;Sí;v01
+P50;Modelo territorial objetivo;¿Cuál es la imagen objetivo?;Planificación;1:25.000;F41;Sí;v01
+P51;Zonificación de usos preferentes;¿Qué uso se propone por zona?;Planificación;1:25.000;D14, D15 y estrategia;Sí;v01
+P52;Clasificación y calificación del suelo;¿Cuál es la situación legal de cada zona?;Planificación;1:25.000;Ley 368-22;Sí;v01
+N60;Mapa normativo;¿Qué se permite, condiciona o prohíbe?;Normativa;1:25.000;P51 y 06-matriz-normativa.csv;Sí;v01
+N61;Condicionantes superpuestos;¿Qué limitaciones adicionales aplican?;Normativa;1:25.000;Riesgo y afecciones;Sí;v01
+P55;Proyectos prioritarios;¿Dónde se localizan las actuaciones?;Gestión;1:25.000;09-proyectos.csv;Sí;v01
+E70;Medidas ambientales;¿Qué medidas de EAE se localizan?;EAE;1:25.000;EAE;Sí;v01
+G80;Seguimiento;¿Dónde se mide y con qué indicadores?;Gestión;1:25.000;10-indicadores.csv;Sí;v01

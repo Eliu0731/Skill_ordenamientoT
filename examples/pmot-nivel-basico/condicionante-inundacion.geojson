@@ -1,0 +1,50 @@
+{
+  "type": "FeatureCollection",
+  "name": "Ejemplo ficticio",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32619"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C-RI",
+        "tipo": "Corredor fluvial de inundación",
+        "nivel": "condicionante",
+        "norma_ref": "N-05",
+        "fuente": "Ejemplo ficticio",
+        "version": "v01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              385800,
+              2080000
+            ],
+            [
+              386200,
+              2080000
+            ],
+            [
+              386200,
+              2088500
+            ],
+            [
+              385800,
+              2088500
+            ],
+            [
+              385800,
+              2080000
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

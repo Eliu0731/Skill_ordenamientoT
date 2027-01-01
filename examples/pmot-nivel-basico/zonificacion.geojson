@@ -1,0 +1,250 @@
+{
+  "type": "FeatureCollection",
+  "name": "Ejemplo ficticio",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32619"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zona": "A1",
+        "categoria": "Agropecuario de llanura",
+        "clasificacion": "no urbanizable",
+        "calificacion": "agropecuario",
+        "uso_principal": "Agricultura y ganadería extensiva",
+        "area_ha": 6850,
+        "norma_ref": "N-02",
+        "fuente": "Ejemplo ficticio",
+        "version": "v01"
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                380000,
+                2080000
+              ],
+              [
+                383500,
+                2080000
+              ],
+              [
+                383500,
+                2088500
+              ],
+              [
+                380000,
+                2088500
+              ],
+              [
+                380000,
+                2080000
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                389000,
+                2080000
+              ],
+              [
+                390000,
+                2080000
+              ],
+              [
+                390000,
+                2088500
+              ],
+              [
+                389000,
+                2088500
+              ],
+              [
+                389000,
+                2080000
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                383500,
+                2080000
+              ],
+              [
+                389000,
+                2080000
+              ],
+              [
+                389000,
+                2081000
+              ],
+              [
+                383500,
+                2081000
+              ],
+              [
+                383500,
+                2080000
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                383500,
+                2084000
+              ],
+              [
+                389000,
+                2084000
+              ],
+              [
+                389000,
+                2088500
+              ],
+              [
+                383500,
+                2088500
+              ],
+              [
+                383500,
+                2084000
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zona": "F1",
+        "categoria": "Conservación y restauración",
+        "clasificacion": "no urbanizable",
+        "calificacion": "forestal",
+        "uso_principal": "Bosque de galería, humedales y laderas",
+        "area_ha": 3300,
+        "norma_ref": "N-01",
+        "fuente": "Ejemplo ficticio",
+        "version": "v01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              380000,
+              2088500
+            ],
+            [
+              390000,
+              2088500
+            ],
+            [
+              390000,
+              2091800
+            ],
+            [
+              380000,
+              2091800
+            ],
+            [
+              380000,
+              2088500
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zona": "U1",
+        "categoria": "Consolidación urbana",
+        "clasificacion": "urbano",
+        "calificacion": "urbanizado",
+        "uso_principal": "Residencial, comercio y equipamientos",
+        "area_ha": 900,
+        "norma_ref": "N-03",
+        "fuente": "Ejemplo ficticio",
+        "version": "v01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              383500,
+              2081000
+            ],
+            [
+              386500,
+              2081000
+            ],
+            [
+              386500,
+              2084000
+            ],
+            [
+              383500,
+              2084000
+            ],
+            [
+              383500,
+              2081000
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zona": "U2",
+        "categoria": "Expansión urbana prioritaria",
+        "clasificacion": "urbanizable",
+        "calificacion": "urbanizado",
+        "uso_principal": "Expansión residencial y servicios",
+        "area_ha": 750,
+        "norma_ref": "N-04",
+        "fuente": "Ejemplo ficticio",
+        "version": "v01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              386500,
+              2081000
+            ],
+            [
+              389000,
+              2081000
+            ],
+            [
+              389000,
+              2084000
+            ],
+            [
+              386500,
+              2084000
+            ],
+            [
+              386500,
+              2081000
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
