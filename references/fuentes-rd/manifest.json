@@ -1,0 +1,75 @@
+{
+  "origen": "E:\\Plan de Ordenamiento Territorial",
+  "compilado_en": "2027-01-01",
+  "extraccion": "PyMuPDF get_text(sort=True); marcadores ===== PAGINA N =====; página N = página del PDF",
+  "documentos": [
+    {
+      "archivo_texto": "pnot-2024-2054-estructura-consultas.txt",
+      "pdf_original": "2025.02.15 Estructura PNOT - Consultas.pdf",
+      "paginas": 167,
+      "caracteres": 852578,
+      "tipo": "PNOT 2024-2054, propuesta inicial para consulta",
+      "estado": "No aprobado; documento de consulta (2025-02-15)"
+    },
+    {
+      "archivo_texto": "pnot-indice-comentado-2024-2054.txt",
+      "pdf_original": "PNOT_Indice Comentado (1).pdf",
+      "paginas": 7,
+      "caracteres": 20694,
+      "tipo": "Índice comentado / estructura recomendada del PNOT",
+      "estado": "Documento de trabajo"
+    },
+    {
+      "archivo_texto": "pnot-nota-conceptual-2023.txt",
+      "pdf_original": "NC_PNOT - 2do Borrador 07072023.pdf",
+      "paginas": 6,
+      "caracteres": 18962,
+      "tipo": "Nota conceptual PNOT",
+      "estado": "2.º borrador 2023-07-07"
+    },
+    {
+      "archivo_texto": "guia-pmot-2023.txt",
+      "pdf_original": "Guia-Metodologica-para-la-Formulacion-del-PMOT (1).pdf",
+      "paginas": 64,
+      "caracteres": 245075,
+      "tipo": "Guía didáctica para instrumentos de OT municipal, tercera versión",
+      "estado": "Posterior a Ley 368-22; sin fecha de portada visible"
+    },
+    {
+      "archivo_texto": "guia-pmot-2016.txt",
+      "pdf_original": "Guia Final.pdf",
+      "paginas": 104,
+      "caracteres": 235198,
+      "tipo": "Guía metodológica para el PMOT",
+      "estado": "PNUD/DGODT, enero 2016"
+    },
+    {
+      "archivo_texto": "ley-368-22.txt",
+      "pdf_original": "Ley.pdf",
+      "paginas": 45,
+      "caracteres": 113752,
+      "tipo": "Ley núm. 368-22 de OT, Uso de Suelo y Asentamientos Humanos",
+      "estado": "Vigente; G.O. 11092 del 22/12/2022"
+    },
+    {
+      "archivo_texto": "codigos-mapas-herramienta5.txt",
+      "pdf_original": "Codigos Mapas.pdf",
+      "paginas": 3,
+      "caracteres": 10186,
+      "tipo": "Herramientas 5 y 6 de la guía 2016",
+      "estado": "Caja de herramientas 2016"
+    },
+    {
+      "archivo_texto": "usos-suelo-agropecuario-rd.txt",
+      "pdf_original": "Usos de suelo agropecuario.pdf",
+      "paginas": 2,
+      "caracteres": 1794,
+      "tipo": "Clasificación de cultivos dominicanos",
+      "estado": "Documento de apoyo; verificar con Agricultura/MMARN"
+    }
+  ],
+  "otros": [
+    "pnot-toc-consultas.txt",
+    "ley-368-22-indice-articulos.txt"
+  ]
+}

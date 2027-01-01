@@ -1,0 +1,63 @@
+categoria;mapa;fuente;notas
+Generales;Hojas topográficas;U-Texas / Cartográfico;Verificar edición, escala y cobertura
+Generales;Imágenes aéreas;Varias;La guía indica partir de una foto aérea actualizada
+Clima (línea base);Distribución promedio de temperatura;ONAMET;
+Clima (línea base);Distribución promedio de precipitaciones;ONAMET;
+Clima (proyectado);Escenarios de precipitaciones (isoyetas);CNCC;
+Clima (proyectado);Escenarios de temperaturas (isotermas);CNCC;
+Física (geología);Geológico;SGN;
+Física (geomorfología);Geomorfología terrestre (modelos topográficos planos y tridimensionales);;Sin fuente indicada en la guía
+Física (geomorfología);Geomorfología submarina (modelos batimétricos planos y tridimensionales);;Sin fuente indicada en la guía
+Física (geomorfología);Intervalos de pendientes;MARENA;
+Física (geomorfología);Curvas de nivel;;Sin fuente indicada en la guía
+Física (geomorfología);Regiones geomórficas;MARENA;
+Física (hidrología);Cuencas y subcuencas hidrográficas;MARENA;
+Física (hidrología);Localización de fuentes de agua superficiales y subterráneas (demanda/recarga);INDHRI;
+Física (hidrogeología);Hidrogeológico (distribución, tipo, factores de vulnerabilidad y calidad de acuíferos);INDHRI;
+Física (suelos);Asociaciones de suelos;MARENA;
+Física (oceanografía);Patrones de corrientes y oleajes;;Sin fuente indicada en la guía
+Natural (ecosistemas);Tipos de cobertura vegetal (capa de uso y cobertura de la tierra);MARENA;
+Natural (ecosistemas);Distribución de ecosistemas costeros y marinos;MARENA;
+Natural (ecosistemas);Distribución de ecosistemas terrestres (Sistema de Hager y Zanoni, 1993);JBN;
+Natural (ecosistemas);Cobertura boscosa/forestal;MARENA;
+Natural (ecosistemas);Distribución de bosques (seco, conífero, latifoliado, matorrales, etc.);DIARENA;
+Natural (clima-flora);Zonas de vida (Sistema de Holdridge, 1967);MARENA;
+Natural (flora y fauna);Zonas de alto endemismo;MARENA;
+Natural (conservación);Sistema Nacional de Áreas Protegidas (incluidas zonas de amortiguamiento);MARENA;
+Socioeconómico;Político-administrativo;ONE;
+Socioeconómico;Pobreza;MEPyD;
+Espacial;Límite urbano;ONE;
+Espacial;Infraestructura vial;MOPC;
+Espacial;Localización de servicios de educación;MINERD;
+Espacial;Localización de servicios de salud pública;MISPAS;
+Espacial;Localización de infraestructura turística;MITUR;
+Espacial;Localización de proyectos aprobados o en ejecución;MARENA;
+Espacial;Crecimiento urbano;ONE;
+Oferta del territorio;Capacidad productiva de los suelos;MARENA;
+Oferta del territorio;Recursos geológico-mineros;SGN/DGM;
+Oferta del territorio;Potencial eólico;MARENA;
+Uso de recursos;Uso y cobertura de la tierra;MARENA;
+Uso de recursos;Distribución de zonas agrícolas (por tipos de cultivos);DIARENA;
+Uso de recursos;Uso agropecuario (por tipos de ganado);DIARENA;
+Uso de recursos;Distribución de asentamientos humanos (capa de uso y cobertura de la tierra);DIARENA;
+Uso de recursos;Obras hidráulicas (presas y canalizaciones);INDHRI;
+Uso de recursos;Áreas de pesca (por tipos de pesca) y acuicultura;CODOPESCA;
+Uso de recursos;Extracción y procesamiento de agregados;ENERGÍA Y MINAS;
+Uso de recursos;Desarrollo de industrias y zonas francas industriales;;Sin fuente indicada en la guía
+Uso de recursos;Servicios municipales (vertederos, mataderos, mercados y acueductos);;Sin fuente indicada en la guía
+Impactos ambientales;Zonas deforestadas o con degradación de tierras;MARENA;
+Impactos ambientales;Fuentes contaminantes acuáticas, terrestres, costeras y marinas;MARENA;
+Impactos ambientales;Incendios forestales;MARENA;
+Impactos ambientales;Poder radiativo del fuego (PRF, fuegos activos);NASA;
+Impactos ambientales;Zonas de erosión en el borde costero;MARENA;
+Riesgo climático;Sequía;CAZALAC;
+Riesgo climático;Sumersión de la zona costera ante escenarios de aumento del nivel medio del mar;Modelaje;
+Riesgo climático;Alcance del oleaje de tormenta en la costa para escenarios de nivel medio del mar;Modelaje;
+Riesgo climático;Áreas inundables (inundación pluvial, fluvial y costera);;Sin fuente indicada en la guía
+Riesgo climático;Nivel de riesgo frente a amenazas de inundaciones;;Sin fuente indicada en la guía
+Riesgo climático;Cronología de eventos extremos (tormentas, ciclones y huracanes);NOAA;
+Riesgo sísmico;Comportamiento sismotectónico;;Sin fuente indicada en la guía
+Riesgo sísmico;Nivel de riesgo frente a amenazas sísmicas;BID;
+Riesgo sísmico;Fallas sísmicas;;Sin fuente indicada en la guía
+Riesgo sísmico;Historial de eventos sísmicos (profundidad y duración);RSPR;
+Riesgo sísmico/climático;Riesgo de deslizamientos;BID;

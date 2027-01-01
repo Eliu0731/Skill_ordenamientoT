@@ -1,0 +1,20 @@
+codigo;categoria;subcategoria;nivel;color_hex;trama;orden
+C1;Preservacion estricta;;Conservacion;#14532D;solida;10
+C2;Conservacion activa;Mantenimiento de usos actuales;Conservacion;#2E7D32;solida;20
+C2;Conservacion activa;Actividades de conservacion;Conservacion;#2E7D32;puntos;21
+C3;Recuperacion y mejora;;Conservacion;#86EFAC;diagonal;30
+E1;Uso forestal;Existente;Explotacion;#4D7C0F;solida;40
+E1;Uso forestal;A introducir;Explotacion;#4D7C0F;diagonal;41
+E2;Uso agricola;Extensiva;Explotacion;#EAB308;solida;50
+E2;Uso agricola;Intensiva;Explotacion;#EAB308;diagonal;51
+E2;Uso agricola;Otras;Explotacion;#EAB308;puntos;52
+E3;Uso ganadero;Extensiva;Explotacion;#C8B560;solida;60
+E3;Uso ganadero;Intensiva;Explotacion;#C8B560;diagonal;61
+E4;Uso minero;Explotacion activa;Explotacion;#8D6E63;diagonal;70
+E4;Uso minero;Reserva minera;Explotacion;#8D6E63;puntos;71
+E5;Recreo y esparcimiento;;Explotacion;#2DD4BF;puntos;80
+X1;Expansion urbana e industrial;;Expansion;#DC2626;solida;90
+N1;Sin vocacion de uso definida;;Sin vocacion;#9CA3AF;solida;100
+W1;Agua;;Agua;#2B8CBE;solida;110
+R1;Amenaza natural;;Condicionante;#F97316;diagonal;200
+R2;Afeccion legal;;Condicionante;#7C3AED;diagonal;201

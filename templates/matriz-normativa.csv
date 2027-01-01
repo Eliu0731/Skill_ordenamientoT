@@ -1,0 +1,10 @@
+codigo_categoria;categoria;actividad;estado;condiciones;instrumento;norma_ref
+C1;Preservacion estricta;Conservacion de ecosistemas;Propiciado;;;Art. X
+C1;Preservacion estricta;Senderismo;Permitido con limitaciones;Solo por senderos autorizados;Autorizacion;Art. X
+C1;Preservacion estricta;Urbanizacion;Prohibido;;;Art. X
+C2;Conservacion activa;Ganaderia extensiva;Propiciado;Respetar capacidad de carga;Plan de manejo;Art. Y
+C2;Conservacion activa;Agricultura;Permitido con limitaciones;No en pendientes mayores al umbral;Informe tecnico;Art. Y
+E2;Uso agricola;Agricultura intensiva;Permitido;Sujeto a buenas practicas y normativa sectorial;Licencia;Art. Z
+E2;Uso agricola;Urbanizacion;Sometido a EIA;Solo si el plan lo admite y la ley lo permite;EIA;Art. Z
+X1;Expansion urbana;Vivienda;Propiciado;Dentro del perimetro y con servicios;Licencia;Art. W
+X1;Expansion urbana;Mineria;Prohibido;;;Art. W

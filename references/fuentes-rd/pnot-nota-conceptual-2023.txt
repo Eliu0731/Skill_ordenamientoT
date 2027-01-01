@@ -1,0 +1,311 @@
+FUENTE: NC_PNOT - 2do Borrador 07072023.pdf
+PAGINAS: 6
+
+
+===== PAGINA 1 =====
+                                                                            1
+
+
+
+
+Nota Conceptual para formular el Plan Nacional de Ordenamiento Territorial
+(PNOT) de República Dominicana según lo establecido en el marco jurídico
+actual
+
+Introducción
+
+Esta nota conceptual surge en el marco de la formulación del Plan Nacional de Ordenamiento
+Territorial como un documento inicial de consulta y concertación interinstitucional entre el
+Ministerio de Economía, Planificación y Desarrollo (MEPyD), responsable de la formulación
+según la ley 368-22, y el Ministerio de Medio Ambiente y Recursos Naturales (MARENA),
+entidad cogestora según la ley 64-00.
+
+La ley 368-22 en su artículo 21 define el PNOT como un “instrumento de políticas que orienta las
+decisiones de carácter nacional sobre el uso del territorio, compatibilizando las diferentes políticas
+sectoriales, con el objetivo de gestionar y aprovechar los recursos naturales de la Nación para
+alcanzar el desarrollo sostenible, promover la cohesión territorial, impulsar la competitividad y
+mejorar las condiciones de vida de toda la población.”
+
+Contexto y justificación.
+
+La República Dominicana se ha caracterizado durante las últimas 4 décadas, y previo a la pandemia
+por COVID-19, por impulsar un crecimiento económico sostenido acompañado de una expansión
+de la clase media y de una reducción de la tasa de pobreza. A nivel territorial este crecimiento
+significó un aumento de las zonas urbanas, pasando de un país rural a uno eminentemente urbano,
+liderado en parte por el desarrollo de polos turísticos en zonas costeras y actividad manufacturera,
+como lo son las Zonas Económicas Especiales (ZEE). Si bien hemos generado oportunidades para
+la población, también se han generado una serie de desafíos como: proporcionar servicios básicos
+de calidad, viviendas seguras y asequibles, o como el deterioro del ambiente en algunas zonas del
+país.1
+
+En esta gestión de gobierno (2020-2024) se ha impulsado la territorialización de las políticas
+públicas, un esfuerzo que ha implicado visibilizar el territorio, sus necesidades y demandas,
+articulando la oferta de políticas de las distintas sectoriales del gobierno nacional para brindar
+soluciones y generar oportunidades en el lugar donde vive la gente. Sin embargo, aún predomina
+una mirada sectorial de la intervención pública en el territorio, no hay una articulación entre la
+planificación sectorial y el ordenamiento territorial, de manera que las decisiones de política siguen
+siendo fraccionadas, coyunturales y remediadoras.
+
+Esto no es casual, varios factores inciden en ello: en primer lugar, el ordenamiento territorial es
+una  disciplina de  planificación  estratégica e  integral relativamente nueva para República
+
+
+1 Estudio de urbanización y de Desarrollo Territorial realizado por el Banco Mundial junto a la Dirección de Ordenamiento
+Territorial del MEPyD en el año 2022.
+===== PAGINA 2 =====
+                                                                            2
+
+
+
+
+Dominicana2, por lo que contamos con poca o casi nula experiencia en  la formulación e
+implementación de los instrumentos, en parte porque nuestro marco regulatorio y normativo es
+incipiente y está débilmente articulado3; en segundo lugar, ante la ausencia de instrumentos
+legítimos y vinculantes del uso del suelo se genera un clima propicio para la discrecionalidad, en
+muchos casos respondiendo ésta a intereses particulares o a presiones de grupos de gran poder
+económico4; tercero,  el sistema de propiedad de  la  tierra en República Dominicana tiene
+importantes limitaciones lo que ha condicionado en muchas casos la localización de usos y
+actividades estratégicas, y por último, el fraccionamiento político-administrativo del territorio
+dificulta la gestión del uso del suelo generando situaciones que pueden afectar o que afectan
+intereses comunes y colectivos de los/as dominicanos/as.
+
+A continuación, alguno de los problemas que se evidencian en el territorio como resultado de estas
+dinámicas:
+-   Surgimiento de  vulnerabilidades  ambientales como  la  degradación de  los  suelos,  la
+    deforestación, pérdida de biodiversidad, degradación de los acuíferos, contaminación de las
+   cuencas hidrográficas, el suelo y aire, entre otro.
+-  Uso inadecuado de los suelos en función de su capacidad productiva, es decir, el crecimiento
+   no planificado de las ciudades en regiones geomorfológicas y agrogeológicas con condiciones
+   idóneas para el desarrollo de actividades agrícolas, cómo son los casos de Salcedo, Santiago,
+   San Francisco de Macorís, La Vega, Moca, Mao, valle de San Juan y Cotuí.
+-  Uso inadecuado de suelos en Áreas Protegidas y las zonas de amortiguamiento, cómo es el
+   caso de la ladera norte de la cordillera Central, o el caso de Pepillo Salcedo, el cual tiene un
+  20% de su superficie urbana en Área Protegida.
+-   Alta concentración de la población en pocos asentamientos como resultado de un modelo de
+    desarrollo que privilegia unas zonas en detrimento de otras. Sólo 9 asentamientos (7% del total
+   de asentamientos a nivel nacional) concentraban el 68% de la población urbana del país y un
+  50% de la población total5. El nivel de atracción esta generando procesos de despoblamiento
+   de algunas zonas del país, como es el caso de la Región de El Valle.
+-   Desequilibrio en la distribución de los servicios e infraestructuras básicas para satisfacer las
+   necesidades de la población, provocando saturación sobre los asentamientos con un rol
+    funcional de superior jerarquía. Un ejemplo de esto es la ciudad de Santa Cruz de Barahona
+   que es el único asentamiento de la región Enriquillo que posee las infraestructuras de salud de
+    tercer nivel de atención. Lo mismo ocurre con Mao en la región Cibao Noroeste.
+-   Asentamientos humanos (ciudades, polos turísticos) creciendo sin planificación, con altos
+    niveles de informalidad y ocupando zonas de riesgo, cómo es el caso de Verón, Punta Cana.
+
+
+
+
+2 Ley 64-00 de Medio Ambiente y Recursos Naturales, y la reciente ley 368-22 son los principales marcos jurídicos del ordenamiento territorial
+en República Dominicana.
+3 Estudio de urbanización y de Desarrollo Territorial realizado por el Banco Mundial junto a la Dirección de Ordenamiento Territorial del MEPyD
+en el año 2022.
+4 Idem
+5 Estos asentamientos son: el área metropolitana de Santo Domingo, Santiago y su proceso de conurbación hacia otros asentamientos
+consolidados, La Romana, San Pedro de Macorís, Higüey, San Cristóbal, San Francisco de Macorís, La Vega y Puerto Plata. En estos territorios
+se evidencia la concentración económica, la disponibilidad de servicios básicos de mayor complejidad y las oportunidades de empleo,
+conectividad, etc.
+===== PAGINA 3 =====
+                                                                            3
+
+
+
+
+
+  Un grado significativo se produce en las costas impulsado por la industria del turismo en
+   detrimento de los sistemas costero-marinos.
+
+Estos son algunos de los problemas que se evidencian en el Sistema Territorial Dominicano, y es
+una de las razones por las que se introduce en la legislación dominicana el ordenamiento territorial.
+Nuestra condición de insularidad, además, nos coloca como uno de los países más vulnerables al
+cambio climático, pudiendo afectar medios de vida, modificando nuestros litorales y desplazando
+cientos de miles de personas a nivel nacional.
+
+Si bien el marco legal actual del ordenamiento territorial coloca en los ayuntamientos y algunas
+juntas de distrito la definición de los usos de suelo, articulado con las entidades rectores del nivel
+nacional, existen importantes temas que son de interés nacional y que deben responder a una
+mirada estratégica y sistémica del desarrollo, como lo son: la soberanía alimentaria, la protección
+del ambiente (forestales, la biodiversidad, las cuencas hidrográficas, zonas productoras de agua),
+la definición y colocación de infraestructura estratégica (puertos, aeropuertos, presas, embalses,
+producción energética y sus grandes redes de distribución, mercados nacionales), en definitiva
+aquellas estructuras que dan servicio al conjunto del país.
+
+Por último, la lógica que permea el diseño e implementación de los instrumentos de ordenamiento
+territorial en República Dominicana es de arriba hacia abajo6, en el sentido de que el instrumento
+nacional y los instrumentos regionales deben orientar a los gobiernos locales en la definición de
+sus Planes Municipales de Ordenamiento Territorial. Se busca articular entre las distintas escalas
+para que el Sistema Territorial Dominicano en su conjunto funcione de forma más equilibrada.
+
+En conclusión, la función básica del PNOT, para la institucionalidad del Estado, es establecer un
+marco de actuación hacia los poderes públicos orientado a resolver conflictos en beneficio del
+interés común, de forma participada, concertada y transparente entre los agentes socioeconómicos,
+en un horizonte temporal de largo plazo (30 años), donde tan importante como “lo que se debe
+hacer” es lo que “no se debe hacer”, y donde tanto o más importante que resolver los problemas
+actuales es prevenir los potenciales o futuros.
+
+Objetivo general y objetivos específicos del PNOT.
+
+Objetivo General:
+Orientar las decisiones de carácter nacional sobre el uso del territorio, compatibilizando las
+diferentes políticas sectoriales, promoviendo un desarrollo sostenible y mejorando las condiciones
+de vida de la población.
+
+Objetivos Específicos:
+
+OE1- Gestionar y aprovechar los recursos naturales de la nación.  Busca establecer la
+sostenibilidad ambiental en  las actuaciones sobre  el uso del suelo para su conservación,
+
+
+6 Ver Ley 368-22, párrafo III, artículo 20 sobre los Requisitos para planes de ordenamiento territorial.
+===== PAGINA 4 =====
+                                                                            4
+
+
+
+
+
+consolidación y adecuación de usos en suelos subutilizados y/o suelos con usos inadecuados. En
+especial en las zonas costero-marinas, de montaña, valle y llanura. Promoviendo la protección de
+la biodiversidad y las zonas productoras de agua; la gestión integral de riesgos de desastre; y, la
+adaptación y mitigación al cambio climático.
+
+OE2- Promover la cohesión territorial. Busca el desarrollo territorial equilibrado aprovechando
+la diversidad de recursos naturales –  culturales de  las regiones mediante  la dotación de
+infraestructura, equipamientos, servicios y capacidades necesarias para el desarrollo regional y
+municipal. Así como, procurar la igualdad de oportunidades para la población en su lugar de
+origen.
+
+OE3 - Impulsar la competitividad.  Procura desarrollar las potencialidades del territorio en
+función de la estructura productiva sectorial, los aspectos sociales, la identidad cultural, la
+responsabilidad ambiental del territorio.
+
+Alcance general del PNOT
+Establecer medidas de regulación, de intervención y de gestión estratégica del ordenamiento
+territorial, uso y ocupación del suelo para la escala nacional, vinculante a todas las instituciones
+públicas y privadas, con una temporalidad de 30 años, revisado y actualizado cada 10 años.
+
+
+Base Conceptual y Metodológica del PNOT.
+
+El primer ejercicio conceptual lo hacemos alrededor del concepto de territorio, el cual lo
+consideramos, primero, como una construcción social, es decir “cómo un sistema de interacciones
+sociales históricamente determinadas y en constante evolución” (CEPAL, 2010) y, segundo, desde
+la perspectiva de la apropiación social del espacio, en tanto este [el territorio] es sujeto de
+dominio, control y/o administración. Por lo tanto, el territorio no es un constructo natural o
+preestablecido, sino que es dinámico. Las dimensiones físicas y subjetivas que lo caracterizan son
+el resultado de un complejo, y en constante evolución, sistema de interacciones sociales que
+produce, reproduce y transforma los lugares específicos y su vinculación con otros lugares.
+
+Si consideramos el territorio como una construcción social en la que distintos grupos luchan por
+la apropiación y dominio del espacio, el ordenamiento territorial incidiría en el ordenamiento de
+las relaciones de poder que se establecen (o podrían establecerse) entre diferentes actores
+territoriales, de acuerdo con el modo en cómo se relacionan con los componentes del Sistema
+Territorial. Como resultado de dicha interacción se reducen o incrementan sus potencialidades o
+limitaciones. La ecuación potencialidades-limitaciones es la que define la capacidad del
+territorio para generar riquezas, proveer confortabilidad, garantizar bienestar social y
+promover identidad cultural. Cuatro aspectos que, entre otros, definen el fin último del
+ordenamiento territorial: la calidad de vida colectiva de una sociedad7.
+
+7 Extraído del Documento Base trabajado por la consultoría lidereada por el Dr. Rafael Emilia Yunen y Julio del Corral en el año
+2015.
+===== PAGINA 5 =====
+                                                                            5
+
+
+
+
+
+El Sistema Territorial es una representación del modelo de desarrollo de una sociedad, este
+sistema se forma “mediante las actividades que la población practica sobre el medio físico y las
+interacciones que se producen entre ellas a través de los canales de relación que proporcionan
+funcionalidad al sistema” (Orea, 2013, p. 29).. El Sistema Territorial está conformado por tres
+grandes elementos: la estructura, la cual se manifiesta en los componentes del sistema (a decir,
+el sistema natural en el estado actual; la población y sus actividades de producción, consumo y
+de relación social y cultural; el sistema de asentamientos humanos, su comportamiento y
+distribución en el territorio; los canales de relación: intercambios de población, mercancías,
+energía e información; las instituciones y actores que vertebran la sociedad; y, el marco legal que
+define las reglas).; el funcionamiento, se manifiesta en los flujos que circulan por los canales de
+relación que dan funcionalidad al sistema; y por último, la imagen externa, que se refiere a la
+imagen que  la  población  percibe, de forma  polisensorial y  subjetiva  del  territorio  sus
+potencialidades y limitaciones.
+
+Para analizar el Sistema Territorial Dominicano adoptamos un enfoque de sistemas mediante la
+construcción de Modelos  Territoriales8 que permitan  visualizar, no  sólo  las  principales
+características (retos y oportunidades) del Sistema Territorial, sino también, el diseño de los
+modelos territoriales deseados y su posterior implementación.
+
+El proceso de formulación del PNOT implica tres fases complementarias e iterativas:
+
+-   El diagnóstico territorial es una interpretación del sistema territorial en función de la evolución
+    histórica y las tendencias evolutivas sin intervención del sistema territorial actual. Para dicha
+    interpretación estamos recurriendo a la construcción de modelos. Esta fase concluye con dos
+   modelos territoriales, el Modelo de Ocupación Actual, que representa las actividades que
+   soportan el modo de desarrollo, dónde estas se ubican en el territorio nacional y cuál es su
+   comportamiento, identificando conflictos, problemas, riesgos y potencialidades; y, el Modelo
+   de Ocupación Tendencial, el cual representa un escenario a futuro en el que el Sistema
+    Territorial se mantiene impulsado por las mismas dinámicas y regulaciones que hasta hoy (para
+    la propuesta metodológica sobre el cruce de variables para el Diagnóstico Integrado ver
+   documento anexo).
+
+-  La planificación territorial es la definición de un sistema territorial deseado y las medidas
+    (regulación, intervención y gestión) para avanzar hacia él. Para ello recurrimos a la elaboración
+    del Modelo de Ocupación Deseado, que no es más que el escenario al que, como sociedad y
+    estado aspiramos. Esto se realiza sobre la construcción de acuerdos y consensos entre las
+    principales instituciones del estado, la sociedad civil y el sector privado.
+     o  Medidas regulación: definen una normativa general o particular (zonificación) para
+           regular el uso de suelo.
+
+
+
+8 La complejidad que implica analizar el Sistema Territorial exige que recurramos a la construcción de modelos para describir e
+interpretarlo; un modelo es una imagen simplificada de un sistema, su calidad depende, no tanto de la fidelidad con que se
+representa el sistema modelizado sino su capacidad para ayudar a la interpretación de su estructura, funcionamiento e imagen.
+===== PAGINA 6 =====
+                                                                            6
+
+
+
+
+
+     o  Medidas de intervención: en ella se establecen programas y/o proyectos de inversión
+           (pública o privada) que impulsarían el modelo territorial deseado.
+     o  Medidas de gestión: serian aquellas destinadas a ejecutar o implementar el plan. En
+            ella se define el sistema de gestión, responsabilidades institucionales, el seguimiento y
+          monitoreo; y por último el presupuesto y financiamiento
+
+-  La gestión territorial es la coordinación e implementación de las medidas necesarias para
+   conducir el sistema territorial actual hacia el deseado.
+
+Resultados esperados.
+
+-  Documento Base que contiene una descripción del Sistema Territorial Dominicano, una
+    caracterización de los principales retos y oportunidades de este sintetizados en un Modelo de
+   Ocupación Actual y uno Tendencial y:
+     o  La Zonificación Hidrológica: Zonificación que  resulta del  análisis de variables
+           relacionadas a la categorización y calidad de las cuencas hidrográficas y sus cauces de
+           agua.
+-  Evaluación Ambiental Estratégica si bien no es directamente un resultado es el instrumento
+   que garantiza que durante el proceso de formulación se ha considerado la variable ambiental.
+-  Modelo de Ocupación Deseado, es una representación y descripción de hacía donde queremos
+   conducir el Sistema Territorial Nacional, debe ser el resultado de un consenso nacional entre
+    el sector público y el privado (sociedad civil y empresariado). Sobre ella se construyen los
+    objetivos e indicadores de implementación del PNOT.
+-  Normativa Nacional o Zonificaciones Nacionales donde se establecen usos preferenciales
+    del suelo para los subsistemas ambientales, de asentamientos humanos, productivo y de
+    infraestructura, y:
+     o  Lineamientos  territorializados para  la formulación de  los Planes Regionales de
+         Ordenamiento y Desarrollo Territorial y para los Planes Municipales de Ordenamiento
+             Territorial.
+-  Programas o proyectos estratégicos de desarrollo localizados
+-   Vínculo con el Sistema Nacional de Planificación e Inversión Pública
+-  Esquema de Monitoreo y Seguimiento
+-   Proyecto de Ley de Plan Nacional de Ordenamiento Territorial
+
+CRONOGRAMA
+(A consensuar con MARENA)
+
+PRESUPUESTO
+Actualmente el MEPyD dispone de 5 millones de pesos dominicanos para apoyar la formulación
+y socialización del PNOT a través de un proyecto financiado por la Agencia Andaluza de
+Cooperación Internacional para el Desarrollo (AACID).

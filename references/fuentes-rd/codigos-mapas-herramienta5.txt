@@ -1,0 +1,155 @@
+FUENTE: Codigos Mapas.pdf
+PAGINAS: 3
+
+
+===== PAGINA 1 =====
+ETAPA
+          DIAGNóstico territorial - PASO 1
+          HERRAMIENTA 5: LISTADO DE INFORMACIÓN SUGERIDA 2          PARA EL ANÁLISIS TERRITORIAL
+
+  LISTADO DE
+  Información sugerida para el análisis territorial
+
+
+         Componente        Características            Código      Aspectos
+
+                                Naturales del territorio     AMB-01       - Relieve y Suelo.
+                                                    AMB-02       - Recursos Hídricos.
+                                                    AMB-03       - Recursos mineros.
+                                                   AMB-04       - Biodiversidad.          Ambiental
+                                                   AMB-05       - Recursos costeros y marinos.
+                                                   AMB-06       - Clima.
+                                                     AMB-07       - Amenazas naturales.
+                                                   AMB-08       - Área protegida.
+
+                                Población y sus              SE-01          - Población.
+                                  actividades                 SE-02          - Condiciones de vida.
+       Socio-económico                            en el territorio              SE-03          - Actividades económicas y comerciales.
+                                                            SE-04          - Patrimonio cultural tangible e intangible.
+                                                            SE-05          - Organización social y comunitaria.
+
+                            Medio físico y construido    ESP-01 cp    - División político - administrativa.   (Contexto de Planificacion
+                                                           ESP-02 am  - Asentamientos humanos.          (Ambito Municipal)
+                                                           ESP-03        - Polos dominantes de desarrollo.
+           Espacial                                       ESP-04        - Infraestructura.
+                                                           ESP-05        - Servicios municipales y equipamiento.
+                                                           ESP-06        - Espacio público.
+                                                            ESP-07        - Patrimonio natural y monumental.
+                                                          ESP-08        - Vivienda.
+
+
+
+
+
+  66  CAJA DE HERRAMIENTAS
+===== PAGINA 2 =====
+                                                   ETAPA
+                             DIAGNóstico territorial - PASO 1
+                    HERRAMIENTA 5: LISTADO DE INFORMACIÓN SUGERIDA                                2                                   PARA EL ANÁLISIS TERRITORIAL
+
+
+
+Código     Aspectos                     Descripción
+
+AMB-01      Relieve y suelo.                        -  Geomorfología: Topografía, altitud, pendientes, variaciones del relieve,
+                                                  orientación, llanuras de inundación.
+                                                              -  Geología: Formaciones, procesos, zonas de peligros geológicos (presencia
+                                         de fracturas, fallas, zonas de erosión), sismología.
+                                                              -  Suelo (agrícola - forestal – infraestructura): Tipos, características, calidad,
+                                                    distribución, vocación, capacidad productiva, uso, cobertura, erosión e im­
+                                               permeabilidad.
+
+AMB-02     Recursos hídricos.                     -  Aguas superficiales: Cuencas y sub-cuencas (ríos, arroyos, lagos, lagunas
+                                             y cañadas) ubicación, descripción (nacimiento y curso), régimen hídrico
+                                        o hidrológico, fuentes contaminantes, calidad del agua (química, física y
+                                                  bacteriológica) y caudal ecológico.
+                                                              -  Aguas subterráneas: Localización y descripción de acuíferos (hidrogeolo­
+                                                          gía), áreas de recarga, demanda actual y usos, fuentes contaminantes,
+                                                calidad del agua (química, física y bacteriológica).
+
+AMB-03     Recursos mineros.                     -  Minería metálica:
+                                                              -  Minería no-metálica: Agregados de construcción.
+                                                  (Actual y potencial)
+
+AMB-04      Biodiversidad.                          -  Ecosistemas terrestres y de agua dulce: Ambientes, flora y fauna (terres­
+                                                         tres, acuáticos, costeros y marinos), impacto antrópico, áreas frágiles,
+                                                  descripción, especies claves, raras, endémicas o amenazadas de la flora y
+                                                fauna.
+                                                              -  Ecosistema costero y marino: Recursos (arrecifes, playas, manglares, pes­
+                                                         ca), fuentes contaminantes.
+
+AMB-05     Recursos costeros                      -  Seleccionar ecosistemas costeros que funcionan como un recurso, capaci­
+            y marinos.                     dad de carga, capacidad productiva.
+                                                                -  Oleaje, batimetría, corrientes, mareas, sistema costero, transporte de sedi­
+                                           mentos, fenómenos de erosión-acumulación.
+
+AMB-06     Clima.                                     -  Información meteorológica (precipitaciones, temperatura, viento y otras
+                                                  variables climáticas), variaciones estacionales e interanuales, gradientes
+                                                climáticos altitudinales
+                                                              -  (Cambio climático): Escenarios de cambios de temperatura y precipitacio­
+                                                 nes, islas de calor, ascenso del nivel del mar, frecuencia e intensidad de
+                                             eventos extremos.
+
+
+
+
+                                                                                           ETAPA 2  67
+===== PAGINA 3 =====
+ETAPA
+          DIAGNóstico territorial - PASO 1
+           HERRAMIENTA 5: LISTADO DE INFORMACIÓN SUGERIDA 2                        PARA EL ANÁLISIS TERRITORIAL
+
+
+
+      Código      Aspectos                  Descripción
+
+      AMB-07      Amenazas.                           -  Eventos meteorológicos extremos, inundaciones, sequías, incendios fores­
+                                                           tales, deslizamientos.
+
+     AMB-08      Áreas protegidas.                  -  Porción dedicada a la protección y mantenimiento de elementos signifi­
+                                                      cativos de la biodiversidad y de recursos naturales y culturales asociados,
+                                            que requiere de objetivos y manejos muy precisos y especializados esta­
+                                                    blecidos por mandato legal y otros medios efectivos.
+
+       SE-01         Población.                            -  Composición, distribución, dimensión y estructura de la población, población
+                                                   por sexos, edades, escolaridad, natalidad, mortalidad, procesos migratorios.
+
+      SE-02        Condiciones de vida.              -  Pobreza, salud, educación, empleo, mano de obra programas de asistencia
+                                                            social.
+
+      SE-03        Actividades económicas         -  Actividades por sector económico. Primario (pesca, minería, agricultura y
+                   y comerciales.                   ganadería), secundario (industrias) y servicios (turismo y comercio).
+
+      SE-04 -AM1-   Patrimonio cultural                -  Centros históricos y arqueológicos, tradiciones y costumbres. Arte.
+                    tangible e intangible.
+
+      SE-05        Organización social y             - Número y tipo de organizaciones de diferentes niveles, capacidad de las
+                    comunitaria.                    organizaciones, participación y liderazgo, influencia en la comunidad.
+
+      ESP-01        División política -                  -  Descripción político-administrativa: municipios, distritos municipales, sec­
+                     administrativa.                  ciones, parajes, barrios y sub-barrios.
+
+      ESP-02      Asentamientos humanos.       -  Localización, superficie, límites.
+
+      ESP-03       Polos dominantes de             -  Enclaves turísticos.
+                     desarrollo
+
+      ESP-04        Infraestructura.                     -  Educación, salud, abastecimiento de agua, movilidad, energía, telecomuni­
+                                                     caciones, alcantarillado pluvial y sanitario, aguas residuales.
+
+      ESP-05        Servicios municipales y          -  Mataderos, cementerios, vertederos, mercados, bibliotecas recreativo, reli­
+                   equipamiento.                   gioso, de seguridad ciudadana, comunicacional, municipal y cultural, acti­
+                                                  vidades comunitarias, refugios ante desastres.
+
+      ESP-06       Espacio público.                    -  Plazas, parques, áreas verdes, calles y aceras.
+
+      ESP-07       Patrimonio natural y              - Monumentos y sitios.
+                 monumental.
+      ESP-08       Vivienda.                             - Número y tipo de viviendas, localización, zona rural y urbana, estado, ma­
+                                                            teriales, particularidades locales, disponibilidad de servicios de agua den­
+                                                         tro de la vivienda y riesgos asociados a la vivienda.
+
+
+
+
+  68  CAJA DE HERRAMIENTAS

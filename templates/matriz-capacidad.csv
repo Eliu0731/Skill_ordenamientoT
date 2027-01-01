@@ -1,0 +1,6 @@
+unidad_id;unidad;conservacion;agricola;ganaderia;recreo;urbanizacion;extractiva;industria;vertederos;otras
+U01;Bosque de ribera bien conservado;V;Cl;Cl;Cl;I;I;I;I;NA
+U02;Cultivos de secano sobre glacis;Cs;V;Cs;Cs;Cl;I;I;I;NA
+U03;Matorral degradado sobre margas;Cs;Cl;Cs;Cs;Cl;Cl;Cl;NA;NA
+U04;Asentamiento rural consolidado;I;I;I;Cl;V;I;Cl;NA;NA
+U05;Cantera activa;I;I;I;I;I;V;I;Cl;NA
